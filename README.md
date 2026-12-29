@@ -2,7 +2,15 @@
 
 [Wavect GmbH](https://wavect.io/) publishes original research with the data and code behind each finding. Read the reports here or change the inputs in Google Colab.
 
-[AI evaluation and operations](#ai-evaluation-and-operations) · [Software maintenance and cloud migration](#software-maintenance-and-cloud-migration) · [Data governance and financial systems](#data-governance-and-financial-systems)
+[New studies](#new-studies) · [AI evaluation and operations](#ai-evaluation-and-operations) · [Software maintenance and cloud migration](#software-maintenance-and-cloud-migration) · [Data governance and financial systems](#data-governance-and-financial-systems)
+
+## New studies
+
+| Study | Evidence | Finding | Run |
+| --- | --- | --- | --- |
+| [Can EU AI Act search handle everyday language?](studies/ai-act-retrieval/README.md) | 120 bilingual test queries | Word search found the target in the top three for 56/60 formal queries and 16/60 everyday queries. | [Colab](https://colab.research.google.com/drive/1LGjdIRLCd_CW0SObEVLYOoxuKYaWrAli) |
+| [Does enlarging a scan improve amount OCR?](studies/ocr-amounts/README.md) | 4,480 Tesseract reads | On 384 synthetic fields, bicubic enlargement cut accepted errors from 18 to one but more than tripled their combined absolute size. | [Colab](https://colab.research.google.com/drive/1wZRwIbuJqkIijNy1a6gMXhZJtVrpDR-D) |
+| [How many status incidents can polling miss?](studies/status-polling/README.md) | 100 public records | 14 of 99 resolved records had only a resolution update. Even minute polling missed those 14 in a replay. | [Colab](https://colab.research.google.com/drive/1LBDeR_Q3BRhwOBe9upUsj3aXnwrTQMua) |
 
 ## AI evaluation and operations
 
@@ -34,7 +42,7 @@
 
 ## How to read the evidence
 
-The Python and npm studies use public release metadata. The backup schedule study replays historical time-zone rules. The remaining studies use constructed examples or mathematical models. Their counts describe the inputs we tested and cannot establish how common a failure is in production.
+The new studies use authored questions against official EU texts, OCR runs on synthetic images and a replay of public incident histories. The Python and npm studies use public release metadata. The backup schedule study replays historical time-zone rules. The remaining studies use constructed examples or mathematical models. Their counts describe the inputs we tested and cannot establish how common a failure is in production.
 
 Each report gives the assumptions, method, results and limits. [Download the catalog](catalog.json) for a machine-readable list of reports, notebooks and run links.
 
@@ -52,10 +60,12 @@ python3 verify.py
 
 To test just one study, run `python3 verify.py rag-policy-dates`. [The verifier](verify.py) executes the bundled code cells in temporary directories, checks saved output and compares the evidence files. Read the code before running it, especially in a fork. Temporary directories do not isolate untrusted code.
 
+For a second calculation using only the CSVs, run `python3 crosscheck.py`. It checks every polling offset, reconstructs numeric formats for all OCR rules and scores the top-three and split retrieval results from candidate IDs. The [checks](crosscheck.py) run offline. Each new study also includes a separate collector for rebuilding or refreshing the input.
+
 ## Cite a finding
 
 Cite the individual study and include the assumptions that matter to the result. For example, “Wavect GmbH (2026), [Can a daily backup leave a 47-hour gap in Vienna?](https://github.com/wavect/research/blob/v1.1.0/studies/backup-dst/README.md), version 1.0, 02:30 local schedule with nonexistent times skipped.” For a modified run, include the changed inputs.
 
-[Versioned collection](https://github.com/wavect/research/releases/tag/v1.1.0) · [Citation metadata](CITATION.cff) · [Report a correction](https://github.com/wavect/research/issues)
+[Versioned collection](https://github.com/wavect/research/releases/tag/v1.2.0) · [Citation metadata](CITATION.cff) · [Report a correction](https://github.com/wavect/research/issues)
 
 Please include the study, version, expected result and a small synthetic example when reporting a discrepancy. Keep private records and credentials out of public issues.

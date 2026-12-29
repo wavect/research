@@ -1,0 +1,31 @@
+page,scope,seconds,closed,resolution_only,windows,shortest_seconds,min_seen,max_seen,average_seen,median_seen,phase_zero_seen,guaranteed
+github,all,60,50,3,47,243.036,47,47,47.0,47.0,47,47
+github,all,300,50,3,47,243.036,46,47,46.81,47.0,47,46
+github,all,900,50,3,47,243.036,45,46,45.47,45.0,45,44
+github,all,1800,50,3,47,243.036,42,45,43.5878,44.0,44,39
+github,all,3600,50,3,47,243.036,33,40,36.535,36.0,36,21
+github,exclude impact none,60,47,0,47,243.036,47,47,47.0,47.0,47,47
+github,exclude impact none,300,47,0,47,243.036,46,47,46.81,47.0,47,46
+github,exclude impact none,900,47,0,47,243.036,45,46,45.47,45.0,45,44
+github,exclude impact none,1800,47,0,47,243.036,42,45,43.5878,44.0,44,39
+github,exclude impact none,3600,47,0,47,243.036,33,40,36.535,36.0,36,21
+cloudflare,all,60,49,11,38,507.226,38,38,38.0,38.0,38,38
+cloudflare,all,300,49,11,38,507.226,38,38,38.0,38.0,38,38
+cloudflare,all,900,49,11,38,507.226,36,38,37.0556,37.0,38,35
+cloudflare,all,1800,49,11,38,507.226,31,35,33.1178,33.0,33,27
+cloudflare,all,3600,49,11,38,507.226,24,32,27.5306,27.0,25,20
+cloudflare,exclude impact none,60,46,9,37,507.226,37,37,37.0,37.0,37,37
+cloudflare,exclude impact none,300,46,9,37,507.226,37,37,37.0,37.0,37,37
+cloudflare,exclude impact none,900,46,9,37,507.226,35,37,36.0556,36.0,37,34
+cloudflare,exclude impact none,1800,46,9,37,507.226,30,34,32.1178,32.0,32,26
+cloudflare,exclude impact none,3600,46,9,37,507.226,23,31,26.5306,26.0,24,19
+both,all,60,99,14,85,243.036,85,85,85.0,85.0,85,85
+both,all,300,99,14,85,243.036,84,85,84.81,85.0,85,84
+both,all,900,99,14,85,243.036,81,84,82.5256,83.0,83,79
+both,all,1800,99,14,85,243.036,74,79,76.7056,77.0,77,66
+both,all,3600,99,14,85,243.036,59,70,64.0656,64.0,61,41
+both,exclude impact none,60,93,9,84,243.036,84,84,84.0,84.0,84,84
+both,exclude impact none,300,93,9,84,243.036,83,84,83.81,84.0,84,83
+both,exclude impact none,900,93,9,84,243.036,80,83,81.5256,82.0,82,78
+both,exclude impact none,1800,93,9,84,243.036,73,78,75.7056,76.0,76,65
+both,exclude impact none,3600,93,9,84,243.036,58,69,63.0656,63.0,60,40

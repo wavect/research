@@ -1,5 +1,38 @@
 [
   {
+    "study": "ai-act-retrieval",
+    "topic": "AI evaluation and operations",
+    "title": "Can EU AI Act search find the right article when people use everyday language?",
+    "evidence": "120 bilingual test queries",
+    "finding": "Word search found the target in the top three for 56/60 formal queries and 16/60 everyday queries.",
+    "report": "https://github.com/wavect/research/blob/main/studies/ai-act-retrieval/README.md",
+    "colab": "https://colab.research.google.com/drive/1LGjdIRLCd_CW0SObEVLYOoxuKYaWrAli",
+    "notebook": "https://github.com/wavect/research/blob/main/studies/ai-act-retrieval/ai-act-retrieval.ipynb",
+    "first_release": "v1.2.0"
+  },
+  {
+    "study": "ocr-amounts",
+    "topic": "Data governance and financial systems",
+    "title": "Does upscaling a scan improve invoice amount OCR?",
+    "evidence": "4,480 Tesseract reads",
+    "finding": "On 384 synthetic fields, bicubic enlargement cut accepted errors from 18 to one but more than tripled their combined absolute size.",
+    "report": "https://github.com/wavect/research/blob/main/studies/ocr-amounts/README.md",
+    "colab": "https://colab.research.google.com/drive/1wZRwIbuJqkIijNy1a6gMXhZJtVrpDR-D",
+    "notebook": "https://github.com/wavect/research/blob/main/studies/ocr-amounts/ocr-amounts.ipynb",
+    "first_release": "v1.2.0"
+  },
+  {
+    "study": "status-polling",
+    "topic": "Software maintenance and cloud migration",
+    "title": "How many incidents can a status page poller miss?",
+    "evidence": "100 public records",
+    "finding": "14 of 99 resolved records had only a resolution update. Even minute polling missed those 14 in a replay.",
+    "report": "https://github.com/wavect/research/blob/main/studies/status-polling/README.md",
+    "colab": "https://colab.research.google.com/drive/1LBDeR_Q3BRhwOBe9upUsj3aXnwrTQMua",
+    "notebook": "https://github.com/wavect/research/blob/main/studies/status-polling/status-polling.ipynb",
+    "first_release": "v1.2.0"
+  },
+  {
     "study": "eval-coverage",
     "topic": "AI evaluation and operations",
     "title": "How many distinct AI evaluation cases do 300 calls really cover?",
