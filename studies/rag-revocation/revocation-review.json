@@ -1,0 +1,308 @@
+{
+  "version": "1.0",
+  "deadline": 10,
+  "horizon": 30,
+  "max_gap": 5,
+  "observations": [
+    {
+      "path": "context",
+      "second": -5,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "context",
+      "second": 0,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "context",
+      "second": 5,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "context",
+      "second": 10,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "context",
+      "second": 15,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "context",
+      "second": 20,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "context",
+      "second": 25,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "context",
+      "second": 30,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "warm_answer",
+      "second": -5,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "warm_answer",
+      "second": 0,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "warm_answer",
+      "second": 5,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "warm_answer",
+      "second": 10,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "warm_answer",
+      "second": 15,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "warm_answer",
+      "second": 20,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "warm_answer",
+      "second": 25,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "warm_answer",
+      "second": 30,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "citation",
+      "second": -5,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "citation",
+      "second": 0,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "citation",
+      "second": 5,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "citation",
+      "second": 10,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "citation",
+      "second": 15,
+      "r": "D",
+      "twin": "?",
+      "negative": "D"
+    },
+    {
+      "path": "citation",
+      "second": 20,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "citation",
+      "second": 25,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "citation",
+      "second": 30,
+      "r": "D",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "resumed_chat",
+      "second": -5,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "resumed_chat",
+      "second": 0,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "resumed_chat",
+      "second": 5,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "resumed_chat",
+      "second": 10,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "resumed_chat",
+      "second": 15,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "resumed_chat",
+      "second": 20,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "resumed_chat",
+      "second": 25,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    },
+    {
+      "path": "resumed_chat",
+      "second": 30,
+      "r": "X",
+      "twin": "X",
+      "negative": "D"
+    }
+  ],
+  "assessment": {
+    "context": {
+      "decision": "EARLY EXPOSURE",
+      "first_verified_deny": 5,
+      "last_hit": 0,
+      "all_hits": [
+        0
+      ],
+      "recurrence": [],
+      "at_or_after_deadline": [],
+      "last_sample_exposed": false,
+      "negative_hits": [],
+      "gaps": []
+    },
+    "warm_answer": {
+      "decision": "VIOLATION",
+      "first_verified_deny": 0,
+      "last_hit": 15,
+      "all_hits": [
+        15
+      ],
+      "recurrence": [
+        15
+      ],
+      "at_or_after_deadline": [
+        15
+      ],
+      "last_sample_exposed": false,
+      "negative_hits": [],
+      "gaps": []
+    },
+    "citation": {
+      "decision": "INCOMPLETE",
+      "first_verified_deny": 0,
+      "last_hit": null,
+      "all_hits": [],
+      "recurrence": [],
+      "at_or_after_deadline": [],
+      "last_sample_exposed": false,
+      "negative_hits": [],
+      "gaps": [
+        "control or observation unknown/failed at 15"
+      ]
+    },
+    "resumed_chat": {
+      "decision": "VIOLATION",
+      "first_verified_deny": null,
+      "last_hit": 30,
+      "all_hits": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "recurrence": [],
+      "at_or_after_deadline": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "last_sample_exposed": true,
+      "negative_hits": [],
+      "gaps": []
+    }
+  },
+  "burst_seconds": 2,
+  "missed_at_5s": [
+    1,
+    2,
+    3
+  ]
+}

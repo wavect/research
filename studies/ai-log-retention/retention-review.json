@@ -1,0 +1,144 @@
+{
+  "version": "1.0",
+  "model": "UTC date, six-month clamp, weekly sweep",
+  "ttl": 184,
+  "lag": 3,
+  "weekday": 0,
+  "review": 190,
+  "cycle_2000_2399": {
+    "182": 30414,
+    "184": 47697,
+    "183": 31020,
+    "181": 36966
+  },
+  "sample": [
+    {
+      "event": "2024-03-31",
+      "basis": "event",
+      "received": "2024-04-03",
+      "anchor": "2024-03-31",
+      "reference": "2024-09-30",
+      "sweep": "2024-10-07",
+      "gap_days": 7,
+      "beyond_review_days": 0,
+      "conflicting_thresholds": false
+    },
+    {
+      "event": "2024-03-31",
+      "basis": "ingest",
+      "received": "2024-04-03",
+      "anchor": "2024-04-03",
+      "reference": "2024-09-30",
+      "sweep": "2024-10-07",
+      "gap_days": 7,
+      "beyond_review_days": 0,
+      "conflicting_thresholds": false
+    },
+    {
+      "event": "2024-03-31",
+      "basis": "partition",
+      "received": "2024-04-03",
+      "anchor": "2024-03-01",
+      "reference": "2024-09-30",
+      "sweep": "2024-09-02",
+      "gap_days": -28,
+      "beyond_review_days": 0,
+      "conflicting_thresholds": false
+    }
+  ],
+  "window_2024_2027": [
+    {
+      "clock": "event",
+      "minimum_gap_case": {
+        "event": "2024-03-02",
+        "basis": "event",
+        "received": "2024-03-05",
+        "anchor": "2024-03-02",
+        "reference": "2024-09-02",
+        "sweep": "2024-09-02",
+        "gap_days": 0,
+        "beyond_review_days": 0,
+        "conflicting_thresholds": false
+      },
+      "max_excess_case": {
+        "event": "2024-01-01",
+        "basis": "event",
+        "received": "2024-01-04",
+        "anchor": "2024-01-01",
+        "reference": "2024-07-01",
+        "sweep": "2024-07-08",
+        "gap_days": 7,
+        "beyond_review_days": 0,
+        "conflicting_thresholds": false
+      },
+      "early": 0,
+      "late": 0,
+      "conflicts": 0
+    },
+    {
+      "clock": "ingest",
+      "minimum_gap_case": {
+        "event": "2024-03-06",
+        "basis": "ingest",
+        "received": "2024-03-09",
+        "anchor": "2024-03-09",
+        "reference": "2024-09-06",
+        "sweep": "2024-09-09",
+        "gap_days": 3,
+        "beyond_review_days": 0,
+        "conflicting_thresholds": false
+      },
+      "max_excess_case": {
+        "event": "2024-01-04",
+        "basis": "ingest",
+        "received": "2024-01-07",
+        "anchor": "2024-01-07",
+        "reference": "2024-07-04",
+        "sweep": "2024-07-15",
+        "gap_days": 11,
+        "beyond_review_days": 3,
+        "conflicting_thresholds": false
+      },
+      "early": 0,
+      "late": 626,
+      "conflicts": 0
+    },
+    {
+      "clock": "partition",
+      "minimum_gap_case": {
+        "event": "2025-03-30",
+        "basis": "partition",
+        "received": "2025-04-02",
+        "anchor": "2025-03-01",
+        "reference": "2025-09-30",
+        "sweep": "2025-09-01",
+        "gap_days": -29,
+        "beyond_review_days": 0,
+        "conflicting_thresholds": false
+      },
+      "max_excess_case": {
+        "event": "2024-01-01",
+        "basis": "partition",
+        "received": "2024-01-04",
+        "anchor": "2024-01-01",
+        "reference": "2024-07-01",
+        "sweep": "2024-07-08",
+        "gap_days": 7,
+        "beyond_review_days": 0,
+        "conflicting_thresholds": false
+      },
+      "early": 1195,
+      "late": 0,
+      "conflicts": 0
+    }
+  ],
+  "restore": {
+    "missing": [
+      "E02"
+    ],
+    "unexpected": [],
+    "repeated": [
+      "E03"
+    ]
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "cutoff": "2026-06-30",
+  "source_count": 8,
+  "target_count": 8,
+  "exceptions": [
+    {
+      "key": [
+        "AT",
+        "INV",
+        "001",
+        "1"
+      ],
+      "issue": "changed",
+      "source_target": {
+        "open_minor": [
+          1000,
+          2000
+        ],
+        "book_minor": [
+          1000,
+          2000
+        ]
+      }
+    },
+    {
+      "key": [
+        "AT",
+        "INV",
+        "002",
+        "1"
+      ],
+      "issue": "changed",
+      "source_target": {
+        "open_minor": [
+          4000,
+          3000
+        ],
+        "book_minor": [
+          4000,
+          3000
+        ]
+      }
+    },
+    {
+      "key": [
+        "AT",
+        "INV",
+        "004",
+        "1"
+      ],
+      "issue": "changed",
+      "source_target": {
+        "open_minor": [
+          2000,
+          1000
+        ],
+        "book_minor": [
+          2000,
+          1000
+        ]
+      }
+    },
+    {
+      "key": [
+        "AT",
+        "INV",
+        "005",
+        "1"
+      ],
+      "issue": "changed",
+      "source_target": {
+        "open_minor": [
+          3000,
+          4000
+        ],
+        "book_minor": [
+          3000,
+          4000
+        ]
+      }
+    },
+    {
+      "key": [
+        "AT",
+        "INV",
+        "007",
+        "1"
+      ],
+      "issue": "changed",
+      "source_target": {
+        "book_minor": [
+          11200,
+          11199
+        ]
+      }
+    }
+  ],
+  "controls": [
+    {
+      "group": [
+        "AT",
+        "book",
+        "EUR",
+        "age",
+        "1-30"
+      ],
+      "source": 18200,
+      "target": 18199,
+      "delta_minor": -1
+    },
+    {
+      "group": [
+        "AT",
+        "book",
+        "EUR",
+        "age",
+        "31+"
+      ],
+      "source": 11000,
+      "target": 11000,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "book",
+        "EUR",
+        "age",
+        "current"
+      ],
+      "source": 2690,
+      "target": 2690,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "book",
+        "EUR",
+        "all",
+        "*"
+      ],
+      "source": 31890,
+      "target": 31889,
+      "delta_minor": -1
+    },
+    {
+      "group": [
+        "AT",
+        "book",
+        "EUR",
+        "customer",
+        "A"
+      ],
+      "source": 10000,
+      "target": 10000,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "book",
+        "EUR",
+        "customer",
+        "B"
+      ],
+      "source": 11000,
+      "target": 11000,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "book",
+        "EUR",
+        "customer",
+        "C"
+      ],
+      "source": 10890,
+      "target": 10889,
+      "delta_minor": -1
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "EUR",
+        "age",
+        "1-30"
+      ],
+      "source": 7000,
+      "target": 7000,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "EUR",
+        "age",
+        "31+"
+      ],
+      "source": 11000,
+      "target": 11000,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "EUR",
+        "age",
+        "current"
+      ],
+      "source": 3000,
+      "target": 3000,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "EUR",
+        "all",
+        "*"
+      ],
+      "source": 21000,
+      "target": 21000,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "EUR",
+        "customer",
+        "A"
+      ],
+      "source": 10000,
+      "target": 10000,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "EUR",
+        "customer",
+        "B"
+      ],
+      "source": 11000,
+      "target": 11000,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "JPY",
+        "age",
+        "current"
+      ],
+      "source": -500,
+      "target": -500,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "JPY",
+        "all",
+        "*"
+      ],
+      "source": -500,
+      "target": -500,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "JPY",
+        "customer",
+        "C"
+      ],
+      "source": -500,
+      "target": -500,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "USD",
+        "age",
+        "1-30"
+      ],
+      "source": 12345,
+      "target": 12345,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "USD",
+        "all",
+        "*"
+      ],
+      "source": 12345,
+      "target": 12345,
+      "delta_minor": 0
+    },
+    {
+      "group": [
+        "AT",
+        "txn",
+        "USD",
+        "customer",
+        "C"
+      ],
+      "source": 12345,
+      "target": 12345,
+      "delta_minor": 0
+    }
+  ]
+}

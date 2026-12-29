@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite the specific report and its assumptions when using an individual result."
+title: "Wavect Research"
+authors:
+  - name: "Wavect GmbH"
+    website: "https://wavect.io/"
+version: "1.0.0"
+date-released: 2026-12-29
+repository-code: "https://github.com/wavect/research"
+url: "https://github.com/wavect/research/releases/tag/v1.0.0"
+abstract: "Reproducible studies of calendar-based retention, access revocation in retrieval-augmented generation, and open-item reconciliation in ERP migrations."
+keywords:
+  - log retention
+  - retrieval-augmented generation
+  - access control
+  - data migration
+  - reconciliation
