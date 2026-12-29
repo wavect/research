@@ -1,0 +1,9 @@
+policy,language,question,initial,announced,corrected,renewal
+travel,en,What is the nightly travel allowance?,EUR 90,EUR 105,EUR 100,EUR 120
+travel,de,Wie hoch ist das Übernachtungslimit?,90 EUR,105 EUR,100 EUR,120 EUR
+returns,en,How many days do we allow for returns?,14 days,21 days,28 days,30 days
+returns,de,Welche Rückgabefrist gilt?,14 Tage,21 Tage,28 Tage,30 Tage
+support,en,What is the support escalation threshold?,8 hours,4 hours,6 hours,2 hours
+support,de,Wann wird ein Supportfall eskaliert?,8 Stunden,4 Stunden,6 Stunden,2 Stunden
+approval,en,Who approves equipment orders?,Team lead,Finance,Operations,Procurement
+approval,de,Wer genehmigt Gerätebestellungen?,Teamleitung,Finanzabteilung,Betrieb,Einkauf

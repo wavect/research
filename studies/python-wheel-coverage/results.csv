@@ -1,0 +1,37 @@
+cutoff,python,target,covered,total,missing
+2025-06-30,cp312,manylinux-x86_64,12,12,
+2025-06-30,cp312,manylinux-aarch64,12,12,
+2025-06-30,cp312,musllinux-x86_64,11,12,scikit-learn
+2025-06-30,cp312,mac-arm64,12,12,
+2025-06-30,cp312,win-amd64,12,12,
+2025-06-30,cp312,win-arm64,5,12,greenlet grpcio matplotlib pandas pyarrow scikit-learn scipy
+2025-06-30,cp313,manylinux-x86_64,12,12,
+2025-06-30,cp313,manylinux-aarch64,12,12,
+2025-06-30,cp313,musllinux-x86_64,11,12,scikit-learn
+2025-06-30,cp313,mac-arm64,12,12,
+2025-06-30,cp313,win-amd64,12,12,
+2025-06-30,cp313,win-arm64,5,12,greenlet grpcio matplotlib pandas pyarrow scikit-learn scipy
+2025-06-30,cp314,manylinux-x86_64,2,12,grpcio lxml matplotlib numpy orjson pandas pillow pyarrow scikit-learn scipy
+2025-06-30,cp314,manylinux-aarch64,2,12,grpcio lxml matplotlib numpy orjson pandas pillow pyarrow scikit-learn scipy
+2025-06-30,cp314,musllinux-x86_64,1,12,greenlet grpcio lxml matplotlib numpy orjson pandas pillow pyarrow scikit-learn scipy
+2025-06-30,cp314,mac-arm64,2,12,grpcio lxml matplotlib numpy orjson pandas pillow pyarrow scikit-learn scipy
+2025-06-30,cp314,win-amd64,2,12,grpcio lxml matplotlib numpy orjson pandas pillow pyarrow scikit-learn scipy
+2025-06-30,cp314,win-arm64,1,12,greenlet grpcio lxml matplotlib numpy orjson pandas pillow pyarrow scikit-learn scipy
+2026-03-31,cp312,manylinux-x86_64,12,12,
+2026-03-31,cp312,manylinux-aarch64,12,12,
+2026-03-31,cp312,musllinux-x86_64,11,12,scikit-learn
+2026-03-31,cp312,mac-arm64,12,12,
+2026-03-31,cp312,win-amd64,12,12,
+2026-03-31,cp312,win-arm64,10,12,grpcio pyarrow
+2026-03-31,cp313,manylinux-x86_64,12,12,
+2026-03-31,cp313,manylinux-aarch64,12,12,
+2026-03-31,cp313,musllinux-x86_64,11,12,scikit-learn
+2026-03-31,cp313,mac-arm64,12,12,
+2026-03-31,cp313,win-amd64,12,12,
+2026-03-31,cp313,win-arm64,10,12,grpcio pyarrow
+2026-03-31,cp314,manylinux-x86_64,12,12,
+2026-03-31,cp314,manylinux-aarch64,12,12,
+2026-03-31,cp314,musllinux-x86_64,11,12,scikit-learn
+2026-03-31,cp314,mac-arm64,12,12,
+2026-03-31,cp314,win-amd64,12,12,
+2026-03-31,cp314,win-arm64,10,12,grpcio pyarrow

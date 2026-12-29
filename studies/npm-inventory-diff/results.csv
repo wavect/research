@@ -1,0 +1,840 @@
+package,classification,before,after,lost_pairs,gained_pairs
+@actions/core,same,1.11.1,1.11.1,0,0
+@actions/exec,same,1.1.1,1.1.1,0,0
+@actions/http-client,same,2.2.3,2.2.3,0,0
+@actions/io,same,1.1.3,1.1.3,0,0
+@ampproject/remapping,same,2.2.1 2.3.0,2.2.1 2.3.0,0,0
+@asamuzakjp/css-color,added,,2.8.3,0,1
+@babel/code-frame,same,7.23.5 7.26.2,7.23.5 7.26.2,0,0
+@babel/compat-data,versions changed,7.23.5 7.26.3,7.23.5 7.26.5,1,1
+@babel/core,same,7.23.6 7.26.0,7.23.6 7.26.0,0,0
+@babel/generator,versions changed,7.23.6 7.26.3,7.23.6 7.26.5,1,1
+@babel/helper-annotate-as-pure,same,7.22.5,7.22.5,0,0
+@babel/helper-compilation-targets,versions changed,7.23.6 7.25.9,7.23.6 7.26.5,1,1
+@babel/helper-environment-visitor,same,7.22.20,7.22.20,0,0
+@babel/helper-function-name,same,7.23.0,7.23.0,0,0
+@babel/helper-hoist-variables,same,7.22.5,7.22.5,0,0
+@babel/helper-module-imports,same,7.22.15 7.25.9,7.22.15 7.25.9,0,0
+@babel/helper-module-transforms,same,7.23.3 7.26.0,7.23.3 7.26.0,0,0
+@babel/helper-plugin-utils,same,7.22.5,7.22.5,0,0
+@babel/helper-simple-access,same,7.22.5,7.22.5,0,0
+@babel/helper-split-export-declaration,same,7.22.6,7.22.6,0,0
+@babel/helper-string-parser,same,7.23.4 7.25.9,7.23.4 7.25.9,0,0
+@babel/helper-validator-identifier,same,7.22.20 7.25.9,7.22.20 7.25.9,0,0
+@babel/helper-validator-option,same,7.23.5 7.25.9,7.23.5 7.25.9,0,0
+@babel/helpers,same,7.23.6 7.26.0,7.23.6 7.26.0,0,0
+@babel/highlight,same,7.23.4,7.23.4,0,0
+@babel/parser,versions changed,7.23.6 7.26.3,7.23.6 7.26.5,1,1
+@babel/plugin-proposal-object-rest-spread,same,7.20.7,7.20.7,0,0
+@babel/plugin-syntax-jsx,same,7.23.3,7.23.3,0,0
+@babel/plugin-syntax-object-rest-spread,same,7.8.3,7.8.3,0,0
+@babel/plugin-transform-destructuring,same,7.23.3,7.23.3,0,0
+@babel/plugin-transform-parameters,same,7.23.3,7.23.3,0,0
+@babel/plugin-transform-react-jsx,same,7.23.4,7.23.4,0,0
+@babel/template,same,7.22.15 7.25.9,7.22.15 7.25.9,0,0
+@babel/traverse,versions changed,7.23.6 7.26.4,7.23.6 7.26.5,1,1
+@babel/types,versions changed,7.23.6 7.26.3,7.23.6 7.26.5,1,1
+@colors/colors,same,1.5.0,1.5.0,0,0
+@commitlint/cli,versions changed,19.6.0,19.6.1,1,1
+@commitlint/config-conventional,same,19.6.0,19.6.0,0,0
+@commitlint/config-validator,same,19.5.0,19.5.0,0,0
+@commitlint/ensure,same,19.5.0,19.5.0,0,0
+@commitlint/execute-rule,same,19.5.0,19.5.0,0,0
+@commitlint/format,same,19.5.0,19.5.0,0,0
+@commitlint/is-ignored,same,19.6.0,19.6.0,0,0
+@commitlint/lint,same,19.6.0,19.6.0,0,0
+@commitlint/load,versions changed,19.5.0,19.6.1,1,1
+@commitlint/message,same,19.5.0,19.5.0,0,0
+@commitlint/parse,same,19.5.0,19.5.0,0,0
+@commitlint/read,same,19.5.0,19.5.0,0,0
+@commitlint/resolve-extends,same,19.5.0,19.5.0,0,0
+@commitlint/rules,same,19.6.0,19.6.0,0,0
+@commitlint/to-lines,same,19.5.0,19.5.0,0,0
+@commitlint/top-level,same,19.5.0,19.5.0,0,0
+@commitlint/types,same,19.5.0,19.5.0,0,0
+@conventional-commits/parser,same,0.4.1,0.4.1,0,0
+@csstools/color-helpers,added,,5.0.1,0,1
+@csstools/css-calc,added,,2.1.1,0,1
+@csstools/css-color-parser,added,,3.0.7,0,1
+@csstools/css-parser-algorithms,added,,3.0.4,0,1
+@csstools/css-tokenizer,added,,3.0.3,0,1
+@eslint-community/eslint-utils,same,4.4.1,4.4.1,0,0
+@eslint-community/regexpp,same,4.12.1,4.12.1,0,0
+@eslint/eslintrc,same,2.1.4,2.1.4,0,0
+@eslint/js,same,8.57.1,8.57.1,0,0
+@fastify/busboy,same,2.1.1,2.1.1,0,0
+@google-automations/git-file-utils,same,2.0.0,2.0.0,0,0
+@humanwhocodes/config-array,same,0.13.0,0.13.0,0,0
+@humanwhocodes/module-importer,same,1.0.1,1.0.1,0,0
+@humanwhocodes/object-schema,same,2.0.3,2.0.3,0,0
+@iarna/toml,same,3.0.0,3.0.0,0,0
+@isaacs/cliui,same,8.0.2,8.0.2,0,0
+@isaacs/fs-minipass,same,4.0.1,4.0.1,0,0
+@isaacs/import-jsx,same,4.0.1,4.0.1,0,0
+@isaacs/string-locale-compare,same,1.1.0,1.1.0,0,0
+@istanbuljs/load-nyc-config,same,1.1.0,1.1.0,0,0
+@istanbuljs/schema,same,0.1.3,0.1.3,0,0
+@jridgewell/gen-mapping,same,0.3.3 0.3.8,0.3.3 0.3.8,0,0
+@jridgewell/resolve-uri,same,3.1.1 3.1.2,3.1.1 3.1.2,0,0
+@jridgewell/set-array,same,1.1.2 1.2.1,1.1.2 1.2.1,0,0
+@jridgewell/sourcemap-codec,same,1.4.15 1.5.0,1.4.15 1.5.0,0,0
+@jridgewell/trace-mapping,same,0.3.20 0.3.25,0.3.20 0.3.25,0,0
+@jsep-plugin/assignment,same,1.3.0,1.3.0,0,0
+@jsep-plugin/regex,same,1.0.4,1.0.4,0,0
+@nodelib/fs.scandir,same,2.1.5,2.1.5,0,0
+@nodelib/fs.stat,same,2.0.5,2.0.5,0,0
+@nodelib/fs.walk,same,1.2.8,1.2.8,0,0
+@npmcli/agent,same,2.2.2 3.0.0,2.2.2 3.0.0,0,0
+@npmcli/arborist,same,7.5.4 8.0.0,7.5.4 8.0.0,0,0
+@npmcli/eslint-config,versions changed,5.0.1,5.1.0,1,1
+@npmcli/fs,same,3.1.1 4.0.0,3.1.1 4.0.0,0,0
+@npmcli/git,same,5.0.8 6.0.1,5.0.8 6.0.1,0,0
+@npmcli/installed-package-contents,same,2.1.0 3.0.0,2.1.0 3.0.0,0,0
+@npmcli/map-workspaces,same,3.0.6 4.0.2,3.0.6 4.0.2,0,0
+@npmcli/metavuln-calculator,same,7.1.1 8.0.1 9.0.0,7.1.1 8.0.1 9.0.0,0,0
+@npmcli/name-from-folder,same,2.0.0 3.0.0,2.0.0 3.0.0,0,0
+@npmcli/node-gyp,same,3.0.0 4.0.0,3.0.0 4.0.0,0,0
+@npmcli/package-json,versions changed,5.2.1 6.1.0,5.2.1 6.1.1,1,1
+@npmcli/promise-spawn,same,7.0.2 8.0.2,7.0.2 8.0.2,0,0
+@npmcli/query,same,3.1.0 4.0.0,3.1.0 4.0.0,0,0
+@npmcli/redact,same,2.0.1 3.0.0,2.0.1 3.0.0,0,0
+@npmcli/run-script,same,8.1.0 9.0.2,8.1.0 9.0.2,0,0
+@npmcli/template-oss,same,4.23.6,4.23.6,0,0
+@octokit/auth-token,same,3.0.4,3.0.4,0,0
+@octokit/core,same,4.2.4,4.2.4,0,0
+@octokit/endpoint,same,7.0.6,7.0.6,0,0
+@octokit/graphql,same,5.0.6,5.0.6,0,0
+@octokit/openapi-types,same,18.1.1,18.1.1,0,0
+@octokit/plugin-paginate-rest,same,6.1.2,6.1.2,0,0
+@octokit/plugin-request-log,same,1.0.4,1.0.4,0,0
+@octokit/plugin-rest-endpoint-methods,same,7.2.3,7.2.3,0,0
+@octokit/request,same,6.2.8,6.2.8,0,0
+@octokit/request-error,same,3.0.3,3.0.3,0,0
+@octokit/rest,same,19.0.13,19.0.13,0,0
+@octokit/tsconfig,same,1.0.2,1.0.2,0,0
+@octokit/types,same,10.0.0 9.3.2,10.0.0 9.3.2,0,0
+@pkgjs/parseargs,same,0.11.0,0.11.0,0,0
+@rtsao/scc,same,1.1.0,1.1.0,0,0
+@sigstore/bundle,same,2.3.2 3.0.0,2.3.2 3.0.0,0,0
+@sigstore/core,same,1.1.0 2.0.0,1.1.0 2.0.0,0,0
+@sigstore/protobuf-specs,versions changed,0.3.2,0.3.3,1,1
+@sigstore/sign,same,2.3.2 3.0.0,2.3.2 3.0.0,0,0
+@sigstore/tuf,same,2.3.4 3.0.0,2.3.4 3.0.0,0,0
+@sigstore/verify,same,1.2.1 2.0.0,1.2.1 2.0.0,0,0
+@tufjs/canonical-json,same,2.0.0,2.0.0,0,0
+@tufjs/models,same,2.0.1 3.0.1,2.0.1 3.0.1,0,0
+@tufjs/repo-mock,same,3.0.1,3.0.1,0,0
+@types/conventional-commits-parser,same,5.0.1,5.0.1,0,0
+@types/debug,same,4.1.12,4.1.12,0,0
+@types/hast,same,2.3.10,2.3.10,0,0
+@types/json5,same,0.0.29,0.0.29,0,0
+@types/mdast,same,3.0.15 4.0.4,3.0.15 4.0.4,0,0
+@types/minimist,same,1.2.5,1.2.5,0,0
+@types/ms,versions changed,0.7.34,2.1.0,1,1
+@types/node,versions changed,22.10.2,22.10.7,1,1
+@types/normalize-package-data,same,2.4.4,2.4.4,0,0
+@types/npm-package-arg,same,6.1.4,6.1.4,0,0
+@types/parse5,same,6.0.3,6.0.3,0,0
+@types/prop-types,same,15.7.11,15.7.11,0,0
+@types/react,same,17.0.73,17.0.73,0,0
+@types/scheduler,same,0.16.8,0.16.8,0,0
+@types/unist,same,2.0.11 3.0.3,2.0.11 3.0.3,0,0
+@types/yargs,same,16.0.9,16.0.9,0,0
+@types/yargs-parser,same,21.0.3,21.0.3,0,0
+@types/yoga-layout,same,1.9.2,1.9.2,0,0
+@ungap/structured-clone,same,1.2.1,1.2.1,0,0
+@xmldom/xmldom,same,0.8.10,0.8.10,0,0
+JSONStream,same,1.3.5,1.3.5,0,0
+abbrev,same,2.0.0 3.0.0,2.0.0 3.0.0,0,0
+acorn,same,8.14.0,8.14.0,0,0
+acorn-jsx,same,5.3.2,5.3.2,0,0
+agent-base,same,7.1.3,7.1.3,0,0
+aggregate-error,same,3.1.0,3.1.0,0,0
+ajv,same,6.12.6 8.17.1,6.12.6 8.17.1,0,0
+ajv-formats,same,2.1.1,2.1.1,0,0
+ajv-formats-draft2019,same,1.6.1,1.6.1,0,0
+ansi-escapes,same,4.3.2,4.3.2,0,0
+ansi-regex,same,5.0.1 6.1.0,5.0.1 6.1.0,0,0
+ansi-styles,same,3.2.1 4.3.0 6.2.1,3.2.1 4.3.0 6.2.1,0,0
+ansicolors,same,0.3.2,0.3.2,0,0
+anymatch,same,3.1.3,3.1.3,0,0
+append-transform,same,2.0.0,2.0.0,0,0
+aproba,same,2.0.0,2.0.0,0,0
+archy,same,1.0.0,1.0.0,0,0
+argparse,same,1.0.10 2.0.1,1.0.10 2.0.1,0,0
+args,same,5.0.3,5.0.3,0,0
+array-buffer-byte-length,versions changed,1.0.1,1.0.2,1,1
+array-ify,same,1.0.0,1.0.0,0,0
+array-includes,same,3.1.8,3.1.8,0,0
+array.prototype.findlastindex,same,1.2.5,1.2.5,0,0
+array.prototype.flat,versions changed,1.3.2,1.3.3,1,1
+array.prototype.flatmap,versions changed,1.3.2,1.3.3,1,1
+arraybuffer.prototype.slice,versions changed,1.0.3,1.0.4,1,1
+arrify,same,1.0.1,1.0.1,0,0
+astral-regex,same,2.0.0,2.0.0,0,0
+async-hook-domain,same,2.0.4,2.0.4,0,0
+async-retry,same,1.3.3,1.3.3,0,0
+asynckit,same,0.4.0,0.4.0,0,0
+auto-bind,same,4.0.0,4.0.0,0,0
+available-typed-arrays,same,1.0.7,1.0.7,0,0
+b4a,same,1.6.7,1.6.7,0,0
+bail,same,2.0.2,2.0.2,0,0
+balanced-match,same,1.0.2,1.0.2,0,0
+bare-events,versions changed,2.5.0,2.5.4,1,1
+basic-auth-parser,same,0.0.2-1,0.0.2-1,0,0
+before-after-hook,same,2.2.3,2.2.3,0,0
+benchmark,same,2.1.4,2.1.4,0,0
+bin-links,same,4.0.4 5.0.0,4.0.4 5.0.0,0,0
+binary-extensions,same,2.3.0 3.0.0,2.3.0 3.0.0,0,0
+bind-obj-methods,same,3.0.0,3.0.0,0,0
+boolbase,same,1.0.0,1.0.0,0,0
+brace-expansion,same,1.1.11 2.0.1,1.1.11 2.0.1,0,0
+braces,same,3.0.3,3.0.3,0,0
+browserslist,versions changed,4.22.2 4.24.2,4.22.2 4.24.4,1,1
+buffer-from,same,1.1.2,1.1.2,0,0
+cacache,same,18.0.4 19.0.1,18.0.4 19.0.1,0,0
+caching-transform,same,4.0.0,4.0.0,0,0
+call-bind,same,1.0.8,1.0.8,0,0
+call-bind-apply-helpers,same,1.0.1,1.0.1,0,0
+call-bound,versions changed,1.0.2,1.0.3,1,1
+caller,same,1.1.0,1.1.0,0,0
+caller-callsite,same,4.1.0,4.1.0,0,0
+caller-path,same,3.0.1,3.0.1,0,0
+callsites,same,3.1.0,3.1.0,0,0
+camelcase,same,5.0.0 5.3.1,5.0.0 5.3.1,0,0
+camelcase-keys,same,6.2.2,6.2.2,0,0
+caniuse-lite,versions changed,1.0.30001570 1.0.30001687,1.0.30001570 1.0.30001695,1,1
+cardinal,same,2.1.1,2.1.1,0,0
+ccount,same,2.0.1,2.0.1,0,0
+chalk,versions changed,2.4.2 3.0.0 4.1.2 5.3.0,2.4.2 3.0.0 4.1.2 5.4.1,1,1
+character-entities,same,2.0.2,2.0.2,0,0
+character-entities-html4,same,2.1.0,2.1.0,0,0
+character-entities-legacy,same,3.0.0,3.0.0,0,0
+chokidar,same,3.6.0,3.6.0,0,0
+chownr,same,2.0.0 3.0.0,2.0.0 3.0.0,0,0
+ci-info,same,2.0.0 4.1.0,2.0.0 4.1.0,0,0
+cidr-regex,same,4.1.1,4.1.1,0,0
+clean-stack,same,2.2.0,2.2.0,0,0
+cli-boxes,same,2.2.1,2.2.1,0,0
+cli-columns,same,4.0.0,4.0.0,0,0
+cli-cursor,same,3.1.0,3.1.0,0,0
+cli-table3,same,0.6.5,0.6.5,0,0
+cli-truncate,same,2.1.0,2.1.0,0,0
+cliui,same,6.0.0 7.0.4 8.0.1,6.0.0 7.0.4 8.0.1,0,0
+cmd-shim,same,6.0.3 7.0.0,6.0.3 7.0.0,0,0
+code-excerpt,same,3.0.0,3.0.0,0,0
+code-suggester,same,4.3.4,4.3.4,0,0
+color-convert,same,1.9.3 2.0.1,1.9.3 2.0.1,0,0
+color-name,same,1.1.3 1.1.4,1.1.3 1.1.4,0,0
+color-support,same,1.1.3,1.1.3,0,0
+combined-stream,same,1.0.8,1.0.8,0,0
+comma-separated-tokens,same,2.0.3,2.0.3,0,0
+commander,same,2.20.3,2.20.3,0,0
+common-ancestor-path,same,1.0.1,1.0.1,0,0
+commondir,same,1.0.1,1.0.1,0,0
+compare-func,same,2.0.0,2.0.0,0,0
+concat-map,same,0.0.1,0.0.1,0,0
+conventional-changelog-angular,same,7.0.0,7.0.0,0,0
+conventional-changelog-conventionalcommits,same,6.1.0 7.0.2,6.1.0 7.0.2,0,0
+conventional-changelog-writer,same,6.0.1,6.0.1,0,0
+conventional-commits-filter,same,3.0.0,3.0.0,0,0
+conventional-commits-parser,same,5.0.0,5.0.0,0,0
+convert-source-map,same,1.9.0 2.0.0,1.9.0 2.0.0,0,0
+convert-to-spaces,same,1.0.2,1.0.2,0,0
+cosmiconfig,same,9.0.0,9.0.0,0,0
+cosmiconfig-typescript-loader,versions changed,5.1.0,6.1.0,1,1
+cross-spawn,same,7.0.6,7.0.6,0,0
+css-select,same,5.1.0,5.1.0,0,0
+css-what,same,6.1.0,6.1.0,0,0
+cssesc,same,3.0.0,3.0.0,0,0
+cssstyle,versions changed,4.1.0,4.2.1,1,1
+csstype,same,3.1.3,3.1.3,0,0
+dargs,same,8.1.0,8.1.0,0,0
+data-urls,same,5.0.0,5.0.0,0,0
+data-view-buffer,versions changed,1.0.1,1.0.2,1,1
+data-view-byte-length,versions changed,1.0.1,1.0.2,1,1
+data-view-byte-offset,versions changed,1.0.0,1.0.1,1,1
+dateformat,same,3.0.3,3.0.3,0,0
+debug,same,3.2.7 4.3.4 4.4.0,3.2.7 4.3.4 4.4.0,0,0
+decamelize,same,1.2.0,1.2.0,0,0
+decamelize-keys,same,1.1.1,1.1.1,0,0
+decimal.js,same,10.4.3,10.4.3,0,0
+decode-named-character-reference,same,1.0.2,1.0.2,0,0
+dedent,same,1.5.3,1.5.3,0,0
+deep-is,same,0.1.4,0.1.4,0,0
+default-require-extensions,same,3.0.1,3.0.1,0,0
+define-data-property,same,1.1.4,1.1.4,0,0
+define-properties,same,1.2.1,1.2.1,0,0
+delayed-stream,same,1.0.0,1.0.0,0,0
+deprecation,same,2.3.1,2.3.1,0,0
+dequal,same,2.0.3,2.0.3,0,0
+detect-indent,same,6.1.0,6.1.0,0,0
+devlop,same,1.1.0,1.1.0,0,0
+diff,same,4.0.2 5.2.0 7.0.0,4.0.2 5.2.0 7.0.0,0,0
+discontinuous-range,same,1.0.0,1.0.0,0,0
+doctrine,same,2.1.0 3.0.0,2.1.0 3.0.0,0,0
+dom-serializer,same,2.0.0,2.0.0,0,0
+domelementtype,same,2.3.0,2.3.0,0,0
+domhandler,same,5.0.3,5.0.3,0,0
+domutils,versions changed,3.1.0,3.2.2,1,1
+dot-prop,same,5.3.0,5.3.0,0,0
+dunder-proto,versions changed,1.0.0,1.0.1,1,1
+eastasianwidth,same,0.2.0,0.2.0,0,0
+electron-to-chromium,versions changed,1.4.614 1.5.73,1.4.614 1.5.84,1,1
+emoji-regex,same,8.0.0 9.2.2,8.0.0 9.2.2,0,0
+encoding,same,0.1.13,0.1.13,0,0
+entities,same,4.5.0,4.5.0,0,0
+env-paths,same,2.2.1,2.2.1,0,0
+err-code,same,2.0.3,2.0.3,0,0
+error-ex,same,1.3.2,1.3.2,0,0
+es-abstract,versions changed,1.23.5,1.23.9,1,1
+es-define-property,same,1.0.1,1.0.1,0,0
+es-errors,same,1.3.0,1.3.0,0,0
+es-object-atoms,versions changed,1.0.0,1.1.1,1,1
+es-set-tostringtag,versions changed,2.0.3,2.1.0,1,1
+es-shim-unscopables,same,1.0.2,1.0.2,0,0
+es-to-primitive,same,1.3.0,1.3.0,0,0
+es6-error,same,4.1.1,4.1.1,0,0
+escalade,same,3.1.1 3.2.0,3.1.1 3.2.0,0,0
+escape-string-regexp,same,1.0.5 2.0.0 4.0.0 5.0.0,1.0.5 2.0.0 4.0.0 5.0.0,0,0
+eslint,same,8.57.1,8.57.1,0,0
+eslint-import-resolver-node,same,0.3.9,0.3.9,0,0
+eslint-module-utils,same,2.12.0,2.12.0,0,0
+eslint-plugin-es,same,3.0.1,3.0.1,0,0
+eslint-plugin-import,same,2.31.0,2.31.0,0,0
+eslint-plugin-node,same,11.1.0,11.1.0,0,0
+eslint-plugin-promise,same,6.6.0,6.6.0,0,0
+eslint-scope,same,7.2.2,7.2.2,0,0
+eslint-utils,same,2.1.0,2.1.0,0,0
+eslint-visitor-keys,same,1.3.0 3.4.3,1.3.0 3.4.3,0,0
+espree,same,9.6.1,9.6.1,0,0
+esprima,same,4.0.1,4.0.1,0,0
+esquery,same,1.6.0,1.6.0,0,0
+esrecurse,same,4.3.0,4.3.0,0,0
+estraverse,same,5.3.0,5.3.0,0,0
+esutils,same,2.0.3,2.0.3,0,0
+events-to-array,same,1.1.2,1.1.2,0,0
+exponential-backoff,same,3.1.1,3.1.1,0,0
+extend,same,3.0.2,3.0.2,0,0
+fast-deep-equal,same,3.1.3,3.1.3,0,0
+fast-fifo,same,1.3.2,1.3.2,0,0
+fast-json-stable-stringify,same,2.1.0,2.1.0,0,0
+fast-levenshtein,same,2.0.6,2.0.6,0,0
+fast-uri,versions changed,3.0.3,3.0.6,1,1
+fastest-levenshtein,same,1.0.16,1.0.16,0,0
+fastq,versions changed,1.17.1,1.18.0,1,1
+figures,same,3.2.0,3.2.0,0,0
+file-entry-cache,same,6.0.1,6.0.1,0,0
+fill-range,same,7.1.1,7.1.1,0,0
+find-cache-dir,same,3.3.2,3.3.2,0,0
+find-up,same,4.1.0 5.0.0 7.0.0,4.1.0 5.0.0 7.0.0,0,0
+findit,same,2.0.0,2.0.0,0,0
+flat-cache,same,3.2.0,3.2.0,0,0
+flatted,same,3.3.2,3.3.2,0,0
+for-each,same,0.3.3,0.3.3,0,0
+foreground-child,same,2.0.0 3.3.0,2.0.0 3.3.0,0,0
+form-data,same,4.0.1,4.0.1,0,0
+fromentries,same,1.3.2,1.3.2,0,0
+front-matter,same,4.0.2,4.0.2,0,0
+fs-exists-cached,same,1.0.0,1.0.0,0,0
+fs-minipass,same,2.1.0 3.0.3,2.1.0 3.0.3,0,0
+fs.realpath,same,1.0.0,1.0.0,0,0
+fsevents,same,2.3.3,2.3.3,0,0
+function-bind,same,1.1.2,1.1.2,0,0
+function-loop,same,2.0.1,2.0.1,0,0
+function.prototype.name,versions changed,1.1.6,1.1.8,1,1
+functions-have-names,same,1.2.3,1.2.3,0,0
+gensync,same,1.0.0-beta.2,1.0.0-beta.2,0,0
+get-caller-file,same,2.0.5,2.0.5,0,0
+get-intrinsic,versions changed,1.2.6,1.2.7,1,1
+get-package-type,same,0.1.0,0.1.0,0,0
+get-proto,added,,1.0.1,0,1
+get-symbol-description,versions changed,1.0.2,1.1.0,1,1
+git-raw-commits,same,4.0.0,4.0.0,0,0
+github-slugger,same,1.5.0,1.5.0,0,0
+glob,same,10.4.5 7.2.3,10.4.5 7.2.3,0,0
+glob-parent,same,5.1.2 6.0.2,5.1.2 6.0.2,0,0
+global-directory,same,4.0.1,4.0.1,0,0
+globals,same,11.12.0 13.24.0,11.12.0 13.24.0,0,0
+globalthis,same,1.0.4,1.0.4,0,0
+gopd,same,1.2.0,1.2.0,0,0
+graceful-fs,same,4.2.11,4.2.11,0,0
+graphemer,same,1.4.0,1.4.0,0,0
+groff-escape,same,2.0.1,2.0.1,0,0
+handlebars,same,4.7.8,4.7.8,0,0
+hard-rejection,same,2.1.0,2.1.0,0,0
+has-bigints,versions changed,1.0.2,1.1.0,1,1
+has-flag,same,3.0.0 4.0.0,3.0.0 4.0.0,0,0
+has-property-descriptors,same,1.0.2,1.0.2,0,0
+has-proto,same,1.2.0,1.2.0,0,0
+has-symbols,same,1.1.0,1.1.0,0,0
+has-tostringtag,same,1.0.2,1.0.2,0,0
+hasha,same,5.2.2,5.2.2,0,0
+hasown,same,2.0.2,2.0.2,0,0
+hast-util-from-parse5,same,7.1.2,7.1.2,0,0
+hast-util-parse-selector,same,3.1.1,3.1.1,0,0
+hast-util-raw,same,7.2.3,7.2.3,0,0
+hast-util-to-html,same,8.0.4,8.0.4,0,0
+hast-util-to-parse5,same,7.1.0,7.1.0,0,0
+hast-util-whitespace,same,2.0.1,2.0.1,0,0
+hastscript,same,7.2.0,7.2.0,0,0
+he,same,1.2.0,1.2.0,0,0
+hosted-git-info,same,2.8.9 4.1.0 7.0.2 8.0.2,2.8.9 4.1.0 7.0.2 8.0.2,0,0
+html-encoding-sniffer,same,4.0.0,4.0.0,0,0
+html-escaper,same,2.0.2,2.0.2,0,0
+html-void-elements,same,2.0.1,2.0.1,0,0
+http-cache-semantics,same,4.1.1,4.1.1,0,0
+http-proxy-agent,same,7.0.2,7.0.2,0,0
+https-proxy-agent,same,7.0.6,7.0.6,0,0
+iconv-lite,same,0.6.3,0.6.3,0,0
+ignore,same,5.3.2,5.3.2,0,0
+ignore-walk,same,6.0.5 7.0.0,6.0.5 7.0.0,0,0
+import-fresh,same,3.3.0,3.3.0,0,0
+import-meta-resolve,same,4.1.0,4.1.0,0,0
+imurmurhash,same,0.1.4,0.1.4,0,0
+indent-string,same,4.0.0,4.0.0,0,0
+inflight,same,1.0.6,1.0.6,0,0
+inherits,same,2.0.4,2.0.4,0,0
+ini,same,4.1.1 4.1.3 5.0.0,4.1.1 4.1.3 5.0.0,0,0
+init-package-json,same,8.0.0,8.0.0,0,0
+ink,same,3.2.0,3.2.0,0,0
+internal-slot,versions changed,1.0.7,1.1.0,1,1
+ip-address,same,9.0.5,9.0.5,0,0
+ip-regex,same,5.0.0,5.0.0,0,0
+is-array-buffer,versions changed,3.0.4,3.0.5,1,1
+is-arrayish,same,0.2.1,0.2.1,0,0
+is-async-function,versions changed,2.0.0,2.1.0,1,1
+is-bigint,same,1.1.0,1.1.0,0,0
+is-binary-path,same,2.1.0,2.1.0,0,0
+is-boolean-object,versions changed,1.2.0,1.2.1,1,1
+is-buffer,same,2.0.5,2.0.5,0,0
+is-callable,same,1.2.7,1.2.7,0,0
+is-ci,same,2.0.0,2.0.0,0,0
+is-cidr,same,5.1.0,5.1.0,0,0
+is-core-module,versions changed,2.15.1,2.16.1,1,1
+is-data-view,versions changed,1.0.1,1.0.2,1,1
+is-date-object,versions changed,1.0.5,1.1.0,1,1
+is-extglob,same,2.1.1,2.1.1,0,0
+is-finalizationregistry,versions changed,1.1.0,1.1.1,1,1
+is-fullwidth-code-point,same,3.0.0,3.0.0,0,0
+is-generator-function,versions changed,1.0.10,1.1.0,1,1
+is-glob,same,4.0.3,4.0.3,0,0
+is-lambda,same,1.0.1,1.0.1,0,0
+is-map,same,2.0.3,2.0.3,0,0
+is-negative-zero,removed,2.0.3,,1,0
+is-number,same,7.0.0,7.0.0,0,0
+is-number-object,versions changed,1.1.0,1.1.1,1,1
+is-obj,same,2.0.0,2.0.0,0,0
+is-path-inside,same,3.0.3,3.0.3,0,0
+is-plain-obj,same,1.1.0 4.1.0,1.1.0 4.1.0,0,0
+is-plain-object,same,5.0.0,5.0.0,0,0
+is-potential-custom-element-name,same,1.0.1,1.0.1,0,0
+is-regex,versions changed,1.2.0,1.2.1,1,1
+is-set,same,2.0.3,2.0.3,0,0
+is-shared-array-buffer,versions changed,1.0.3,1.0.4,1,1
+is-stream,same,2.0.1,2.0.1,0,0
+is-string,versions changed,1.1.0,1.1.1,1,1
+is-symbol,versions changed,1.1.0,1.1.1,1,1
+is-text-path,same,2.0.0,2.0.0,0,0
+is-typed-array,versions changed,1.1.13,1.1.15,1,1
+is-typedarray,same,1.0.0,1.0.0,0,0
+is-weakmap,same,2.0.2,2.0.2,0,0
+is-weakref,versions changed,1.0.2,1.1.0,1,1
+is-weakset,versions changed,2.0.3,2.0.4,1,1
+is-windows,same,1.0.2,1.0.2,0,0
+isarray,same,2.0.5,2.0.5,0,0
+isexe,same,2.0.0 3.1.1,2.0.0 3.1.1,0,0
+istanbul-lib-coverage,same,3.2.2,3.2.2,0,0
+istanbul-lib-hook,same,3.0.0,3.0.0,0,0
+istanbul-lib-instrument,same,4.0.3,4.0.3,0,0
+istanbul-lib-processinfo,same,2.0.3,2.0.3,0,0
+istanbul-lib-report,same,3.0.1,3.0.1,0,0
+istanbul-lib-source-maps,same,4.0.1,4.0.1,0,0
+istanbul-reports,same,3.1.7,3.1.7,0,0
+jackspeak,same,1.4.2 3.4.3,1.4.2 3.4.3,0,0
+jiti,versions changed,1.21.6,2.4.2,1,1
+js-tokens,same,4.0.0,4.0.0,0,0
+js-yaml,same,3.14.1 4.1.0,3.14.1 4.1.0,0,0
+jsbn,same,1.1.0,1.1.0,0,0
+jsdom,same,24.1.3,24.1.3,0,0
+jsep,same,1.4.0,1.4.0,0,0
+jsesc,same,2.5.2 3.1.0,2.5.2 3.1.0,0,0
+json-buffer,same,3.0.1,3.0.1,0,0
+json-parse-even-better-errors,same,2.3.1 3.0.2 4.0.0,2.3.1 3.0.2 4.0.0,0,0
+json-schema-traverse,same,0.4.1 1.0.0,0.4.1 1.0.0,0,0
+json-stable-stringify-without-jsonify,same,1.0.1,1.0.1,0,0
+json-stringify-nice,same,1.1.4,1.1.4,0,0
+json-stringify-safe,same,5.0.1,5.0.1,0,0
+json5,same,1.0.2 2.2.3,1.0.2 2.2.3,0,0
+jsonparse,same,1.3.1,1.3.1,0,0
+jsonpath-plus,same,10.2.0,10.2.0,0,0
+just-deep-map-values,same,1.2.0,1.2.0,0,0
+just-diff,same,6.0.2,6.0.2,0,0
+just-diff-apply,same,5.5.0,5.5.0,0,0
+just-extend,same,6.2.0,6.2.0,0,0
+just-omit,same,2.2.0,2.2.0,0,0
+just-safe-set,same,4.2.1,4.2.1,0,0
+keyv,same,4.5.4,4.5.4,0,0
+kind-of,same,6.0.3,6.0.3,0,0
+kleur,same,4.1.5,4.1.5,0,0
+leven,same,2.1.0,2.1.0,0,0
+levn,same,0.4.1,0.4.1,0,0
+libtap,same,1.4.1,1.4.1,0,0
+lines-and-columns,same,1.2.4,1.2.4,0,0
+locate-path,same,5.0.0 6.0.0 7.2.0,5.0.0 6.0.0 7.2.0,0,0
+lodash,same,4.17.21,4.17.21,0,0
+lodash.camelcase,same,4.3.0,4.3.0,0,0
+lodash.flattendeep,same,4.4.0,4.4.0,0,0
+lodash.ismatch,same,4.4.0,4.4.0,0,0
+lodash.isplainobject,same,4.0.6,4.0.6,0,0
+lodash.kebabcase,same,4.1.1,4.1.1,0,0
+lodash.merge,same,4.6.2,4.6.2,0,0
+lodash.mergewith,same,4.6.2,4.6.2,0,0
+lodash.snakecase,same,4.1.1,4.1.1,0,0
+lodash.startcase,same,4.4.0,4.4.0,0,0
+lodash.uniq,same,4.5.0,4.5.0,0,0
+lodash.upperfirst,same,4.3.1,4.3.1,0,0
+longest-streak,same,3.1.0,3.1.0,0,0
+loose-envify,same,1.4.0,1.4.0,0,0
+lru-cache,same,10.4.3 5.1.1 6.0.0,10.4.3 5.1.1 6.0.0,0,0
+make-dir,same,3.1.0 4.0.0,3.1.0 4.0.0,0,0
+make-fetch-happen,same,13.0.1 14.0.3,13.0.1 14.0.3,0,0
+map-obj,same,1.0.1 4.3.0,1.0.1 4.3.0,0,0
+markdown-table,same,3.0.4,3.0.4,0,0
+math-intrinsics,versions changed,1.0.0,1.1.0,1,1
+mdast-util-definitions,same,5.1.2,5.1.2,0,0
+mdast-util-find-and-replace,versions changed,2.2.2 3.0.1,2.2.2 3.0.2,1,1
+mdast-util-from-markdown,same,1.3.1 2.0.2,1.3.1 2.0.2,0,0
+mdast-util-gfm,same,2.0.2 3.0.0,2.0.2 3.0.0,0,0
+mdast-util-gfm-autolink-literal,same,1.0.3 2.0.1,1.0.3 2.0.1,0,0
+mdast-util-gfm-footnote,same,1.0.2 2.0.0,1.0.2 2.0.0,0,0
+mdast-util-gfm-strikethrough,same,1.0.3 2.0.0,1.0.3 2.0.0,0,0
+mdast-util-gfm-table,same,1.0.7 2.0.0,1.0.7 2.0.0,0,0
+mdast-util-gfm-task-list-item,same,1.0.2 2.0.0,1.0.2 2.0.0,0,0
+mdast-util-phrasing,same,3.0.1 4.1.0,3.0.1 4.1.0,0,0
+mdast-util-to-hast,same,12.3.0,12.3.0,0,0
+mdast-util-to-markdown,same,1.5.0 2.1.2,1.5.0 2.1.2,0,0
+mdast-util-to-string,same,3.2.0 4.0.0,3.2.0 4.0.0,0,0
+meow,same,12.1.1 8.1.2,12.1.1 8.1.2,0,0
+micromark,same,3.2.0 4.0.1,3.2.0 4.0.1,0,0
+micromark-core-commonmark,same,1.1.0 2.0.2,1.1.0 2.0.2,0,0
+micromark-extension-gfm,same,2.0.3 3.0.0,2.0.3 3.0.0,0,0
+micromark-extension-gfm-autolink-literal,same,1.0.5 2.1.0,1.0.5 2.1.0,0,0
+micromark-extension-gfm-footnote,same,1.1.2 2.1.0,1.1.2 2.1.0,0,0
+micromark-extension-gfm-strikethrough,same,1.0.7 2.1.0,1.0.7 2.1.0,0,0
+micromark-extension-gfm-table,versions changed,1.0.7 2.1.0,1.0.7 2.1.1,1,1
+micromark-extension-gfm-tagfilter,same,1.0.2 2.0.0,1.0.2 2.0.0,0,0
+micromark-extension-gfm-task-list-item,same,1.0.5 2.1.0,1.0.5 2.1.0,0,0
+micromark-factory-destination,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-factory-label,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-factory-space,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-factory-title,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-factory-whitespace,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-util-character,same,1.2.0 2.1.1,1.2.0 2.1.1,0,0
+micromark-util-chunked,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-util-classify-character,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-util-combine-extensions,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-util-decode-numeric-character-reference,same,1.1.0 2.0.2,1.1.0 2.0.2,0,0
+micromark-util-decode-string,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-util-encode,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-util-html-tag-name,same,1.2.0 2.0.1,1.2.0 2.0.1,0,0
+micromark-util-normalize-identifier,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-util-resolve-all,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-util-sanitize-uri,same,1.2.0 2.0.1,1.2.0 2.0.1,0,0
+micromark-util-subtokenize,same,1.1.0 2.0.3,1.1.0 2.0.3,0,0
+micromark-util-symbol,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+micromark-util-types,same,1.1.0 2.0.1,1.1.0 2.0.1,0,0
+mime-db,same,1.52.0,1.52.0,0,0
+mime-types,same,2.1.35,2.1.35,0,0
+mimic-fn,same,2.1.0,2.1.0,0,0
+min-indent,same,1.0.1,1.0.1,0,0
+minify-registry-metadata,same,4.0.0,4.0.0,0,0
+minimatch,same,3.1.2 5.1.6 9.0.5,3.1.2 5.1.6 9.0.5,0,0
+minimist,same,1.2.8,1.2.8,0,0
+minimist-options,same,4.1.0,4.1.0,0,0
+minipass,same,3.3.6 5.0.0 7.1.2,3.3.6 5.0.0 7.1.2,0,0
+minipass-collect,same,2.0.1,2.0.1,0,0
+minipass-fetch,same,3.0.5 4.0.0,3.0.5 4.0.0,0,0
+minipass-flush,same,1.0.5,1.0.5,0,0
+minipass-pipeline,same,1.2.4,1.2.4,0,0
+minipass-sized,same,1.0.3,1.0.3,0,0
+minizlib,same,2.1.2 3.0.1,2.1.2 3.0.1,0,0
+mkdirp,same,1.0.4 3.0.1,1.0.4 3.0.1,0,0
+modify-values,same,1.0.1,1.0.1,0,0
+months,same,2.1.0,2.1.0,0,0
+moo,same,0.5.2,0.5.2,0,0
+mri,same,1.1.4 1.2.0,1.1.4 1.2.0,0,0
+ms,same,2.1.2 2.1.3,2.1.2 2.1.3,0,0
+mute-stream,same,2.0.0,2.0.0,0,0
+natural-compare,same,1.4.0,1.4.0,0,0
+nearley,same,2.20.1,2.20.1,0,0
+negotiator,same,0.6.4 1.0.0,0.6.4 1.0.0,0,0
+neo-async,same,2.6.2,2.6.2,0,0
+nock,same,13.5.6,13.5.6,0,0
+node-fetch,same,2.7.0,2.7.0,0,0
+node-gyp,same,10.3.1 11.0.0,10.3.1 11.0.0,0,0
+node-html-parser,same,6.1.13,6.1.13,0,0
+node-preload,same,0.2.1,0.2.1,0,0
+node-releases,same,2.0.14 2.0.19,2.0.14 2.0.19,0,0
+nopt,same,7.2.1 8.0.0,7.2.1 8.0.0,0,0
+normalize-package-data,same,2.5.0 3.0.3 6.0.2 7.0.0,2.5.0 3.0.3 6.0.2 7.0.0,0,0
+normalize-path,same,3.0.0,3.0.0,0,0
+npm-audit-report,same,6.0.0,6.0.0,0,0
+npm-bundled,same,3.0.1 4.0.0,3.0.1 4.0.0,0,0
+npm-install-checks,same,6.3.0 7.1.1,6.3.0 7.1.1,0,0
+npm-normalize-package-bin,same,3.0.1 4.0.0,3.0.1 4.0.0,0,0
+npm-package-arg,same,11.0.3 12.0.1,11.0.3 12.0.1,0,0
+npm-packlist,same,10.0.0 8.0.2 9.0.0,10.0.0 8.0.2 9.0.0,0,0
+npm-pick-manifest,same,10.0.0 9.1.0,10.0.0 9.1.0,0,0
+npm-profile,same,11.0.1,11.0.1,0,0
+npm-registry-fetch,same,17.1.0 18.0.2,17.1.0 18.0.2,0,0
+npm-user-validate,same,3.0.0,3.0.0,0,0
+nth-check,same,2.1.1,2.1.1,0,0
+nwsapi,same,2.2.16,2.2.16,0,0
+nyc,same,15.1.0,15.1.0,0,0
+object-assign,same,4.1.1,4.1.1,0,0
+object-inspect,same,1.13.3,1.13.3,0,0
+object-keys,same,1.1.1,1.1.1,0,0
+object.assign,versions changed,4.1.5,4.1.7,1,1
+object.fromentries,same,2.0.8,2.0.8,0,0
+object.groupby,same,1.0.3,1.0.3,0,0
+object.values,versions changed,1.2.0,1.2.1,1,1
+once,same,1.4.0,1.4.0,0,0
+onetime,same,5.1.2,5.1.2,0,0
+opener,same,1.5.2,1.5.2,0,0
+optionator,same,0.9.4,0.9.4,0,0
+own-keys,added,,1.0.1,0,1
+own-or,same,1.0.0,1.0.0,0,0
+own-or-env,same,1.0.2,1.0.2,0,0
+p-limit,same,2.3.0 3.1.0 4.0.0,2.3.0 3.1.0 4.0.0,0,0
+p-locate,same,4.1.0 5.0.0 6.0.0,4.1.0 5.0.0 6.0.0,0,0
+p-map,same,3.0.0 4.0.0 7.0.3,3.0.0 4.0.0 7.0.3,0,0
+p-try,same,2.2.0,2.2.0,0,0
+package-hash,same,4.0.0,4.0.0,0,0
+package-json-from-dist,same,1.0.1,1.0.1,0,0
+pacote,same,18.0.6 19.0.1 20.0.0 21.0.0,18.0.6 19.0.1 20.0.0 21.0.0,0,0
+parent-module,same,1.0.1,1.0.1,0,0
+parse-conflict-json,same,3.0.1 4.0.0,3.0.1 4.0.0,0,0
+parse-diff,same,0.11.1,0.11.1,0,0
+parse-github-repo-url,same,1.4.1,1.4.1,0,0
+parse-json,same,5.2.0,5.2.0,0,0
+parse5,same,6.0.1 7.2.1,6.0.1 7.2.1,0,0
+patch-console,same,1.0.0,1.0.0,0,0
+path-exists,same,4.0.0 5.0.0,4.0.0 5.0.0,0,0
+path-is-absolute,same,1.0.1,1.0.1,0,0
+path-key,same,3.1.1,3.1.1,0,0
+path-parse,same,1.0.7,1.0.7,0,0
+path-scurry,same,1.11.1,1.11.1,0,0
+picocolors,same,1.0.0 1.1.1,1.0.0 1.1.1,0,0
+picomatch,same,2.3.1,2.3.1,0,0
+pkg-dir,same,4.2.0,4.2.0,0,0
+platform,same,1.3.6,1.3.6,0,0
+possible-typed-array-names,same,1.0.0,1.0.0,0,0
+postcss-selector-parser,same,6.1.2,6.1.2,0,0
+prelude-ls,same,1.2.1,1.2.1,0,0
+proc-log,same,4.2.0 5.0.0,4.2.0 5.0.0,0,0
+process-on-spawn,same,1.1.0,1.1.0,0,0
+proggy,same,2.0.0 3.0.0,2.0.0 3.0.0,0,0
+promise-all-reject-late,same,1.0.1,1.0.1,0,0
+promise-call-limit,same,3.0.2,3.0.2,0,0
+promise-inflight,same,1.0.1,1.0.1,0,0
+promise-retry,same,2.0.1,2.0.1,0,0
+promzard,same,2.0.0,2.0.0,0,0
+propagate,same,2.0.1,2.0.1,0,0
+property-information,same,6.5.0,6.5.0,0,0
+proxy,same,2.2.0,2.2.0,0,0
+psl,same,1.15.0,1.15.0,0,0
+punycode,same,2.3.1,2.3.1,0,0
+qrcode-terminal,same,0.12.0,0.12.0,0,0
+querystringify,same,2.2.0,2.2.0,0,0
+queue-microtask,same,1.2.3,1.2.3,0,0
+queue-tick,same,1.0.1,1.0.1,0,0
+quick-lru,same,4.0.1,4.0.1,0,0
+railroad-diagrams,same,1.0.0,1.0.0,0,0
+randexp,same,0.4.6,0.4.6,0,0
+react,same,17.0.2,17.0.2,0,0
+react-devtools-core,same,4.28.5,4.28.5,0,0
+react-reconciler,same,0.26.2,0.26.2,0,0
+read,same,4.0.0,4.0.0,0,0
+read-cmd-shim,same,4.0.0 5.0.0,4.0.0 5.0.0,0,0
+read-package-json-fast,same,3.0.2 4.0.0,3.0.2 4.0.0,0,0
+read-pkg,same,5.2.0,5.2.0,0,0
+read-pkg-up,same,7.0.1,7.0.1,0,0
+readdirp,same,3.6.0,3.6.0,0,0
+redent,same,3.0.0,3.0.0,0,0
+redeyed,same,2.1.1,2.1.1,0,0
+reflect.getprototypeof,versions changed,1.0.8,1.0.10,1,1
+regexp.prototype.flags,versions changed,1.5.3,1.5.4,1,1
+regexpp,same,3.2.0,3.2.0,0,0
+rehype-stringify,same,9.0.4,9.0.4,0,0
+release-please,same,16.15.0,16.15.0,0,0
+release-zalgo,same,1.0.0,1.0.0,0,0
+remark,same,14.0.3,14.0.3,0,0
+remark-gfm,same,3.0.1 4.0.0,3.0.1 4.0.0,0,0
+remark-github,same,11.2.4,11.2.4,0,0
+remark-man,same,8.0.1,8.0.1,0,0
+remark-parse,same,10.0.2 11.0.0,10.0.2 11.0.0,0,0
+remark-rehype,same,10.1.0,10.1.0,0,0
+remark-stringify,same,10.0.3 11.0.0,10.0.3 11.0.0,0,0
+require-directory,same,2.1.1,2.1.1,0,0
+require-from-string,same,2.0.2,2.0.2,0,0
+require-inject,same,1.4.4,1.4.4,0,0
+require-main-filename,same,2.0.0,2.0.0,0,0
+requires-port,same,1.0.0,1.0.0,0,0
+resolve,versions changed,1.22.8,1.22.10,1,1
+resolve-from,same,3.0.0 4.0.0 5.0.0,3.0.0 4.0.0 5.0.0,0,0
+restore-cursor,same,3.1.0,3.1.0,0,0
+ret,same,0.1.15,0.1.15,0,0
+retry,same,0.12.0 0.13.1,0.12.0 0.13.1,0,0
+reusify,same,1.0.4,1.0.4,0,0
+rimraf,same,3.0.2 5.0.10,3.0.2 5.0.10,0,0
+rrweb-cssom,versions changed,0.7.1,0.7.1 0.8.0,0,1
+run-parallel,same,1.2.0,1.2.0,0,0
+sade,same,1.8.1,1.8.1,0,0
+safe-array-concat,versions changed,1.1.2,1.1.3,1,1
+safe-push-apply,added,,1.0.0,0,1
+safe-regex-test,versions changed,1.0.3,1.1.0,1,1
+safer-buffer,same,2.1.2,2.1.2,0,0
+saxes,same,6.0.0,6.0.0,0,0
+scheduler,same,0.20.2,0.20.2,0,0
+schemes,same,1.4.0,1.4.0,0,0
+semver,same,5.7.2 6.3.1 7.6.3,5.7.2 6.3.1 7.6.3,0,0
+set-blocking,same,2.0.0,2.0.0,0,0
+set-function-length,same,1.2.2,1.2.2,0,0
+set-function-name,same,2.0.2,2.0.2,0,0
+set-proto,added,,1.0.0,0,1
+shebang-command,same,2.0.0,2.0.0,0,0
+shebang-regex,same,3.0.0,3.0.0,0,0
+shell-quote,same,1.8.1,1.8.1,0,0
+side-channel,same,1.1.0,1.1.0,0,0
+side-channel-list,same,1.0.0,1.0.0,0,0
+side-channel-map,same,1.0.1,1.0.1,0,0
+side-channel-weakmap,same,1.0.2,1.0.2,0,0
+signal-exit,same,3.0.7 4.1.0,3.0.7 4.1.0,0,0
+sigstore,same,2.3.1 3.0.0,2.3.1 3.0.0,0,0
+slice-ansi,same,3.0.0,3.0.0,0,0
+smart-buffer,same,4.2.0,4.2.0,0,0
+smtp-address-parser,same,1.1.0,1.1.0,0,0
+socks,same,2.8.3,2.8.3,0,0
+socks-proxy-agent,same,8.0.5,8.0.5,0,0
+source-map,same,0.6.1,0.6.1,0,0
+source-map-support,same,0.5.21,0.5.21,0,0
+space-separated-tokens,same,2.0.2,2.0.2,0,0
+spawk,same,1.8.2,1.8.2,0,0
+spawn-wrap,same,2.0.0,2.0.0,0,0
+spdx-correct,same,3.2.0,3.2.0,0,0
+spdx-exceptions,same,2.5.0,2.5.0,0,0
+spdx-expression-parse,same,3.0.1 4.0.0,3.0.1 4.0.0,0,0
+spdx-license-ids,versions changed,3.0.20,3.0.21,1,1
+split,same,1.0.1,1.0.1,0,0
+split2,same,4.2.0,4.2.0,0,0
+sprintf-js,same,1.0.3 1.1.3,1.0.3 1.1.3,0,0
+ssri,same,10.0.6 12.0.0,10.0.6 12.0.0,0,0
+stack-utils,same,2.0.6,2.0.6,0,0
+streamx,versions changed,2.21.0,2.21.1,1,1
+string-width,same,4.2.3 5.1.2,4.2.3 5.1.2,0,0
+string.prototype.trim,same,1.2.10,1.2.10,0,0
+string.prototype.trimend,same,1.0.9,1.0.9,0,0
+string.prototype.trimstart,same,1.0.8,1.0.8,0,0
+stringify-entities,same,4.0.4,4.0.4,0,0
+strip-ansi,same,6.0.1 7.1.0,6.0.1 7.1.0,0,0
+strip-bom,same,3.0.0 4.0.0,3.0.0 4.0.0,0,0
+strip-indent,same,3.0.0,3.0.0,0,0
+strip-json-comments,same,3.1.1,3.1.1,0,0
+supports-color,same,5.5.0 7.2.0 9.4.0,5.5.0 7.2.0 9.4.0,0,0
+supports-preserve-symlinks-flag,same,1.0.0,1.0.0,0,0
+symbol-tree,same,3.2.4,3.2.4,0,0
+tap,same,16.3.10,16.3.10,0,0
+tap-mocha-reporter,same,5.0.4,5.0.4,0,0
+tap-parser,same,11.0.2,11.0.2,0,0
+tap-yaml,same,1.0.2,1.0.2,0,0
+tar,same,6.2.1 7.4.3,6.2.1 7.4.3,0,0
+tar-stream,same,3.1.7,3.1.7,0,0
+tcompare,same,5.0.7,5.0.7,0,0
+test-exclude,same,6.0.0,6.0.0,0,0
+text-decoder,versions changed,1.2.2,1.2.3,1,1
+text-extensions,same,2.4.0,2.4.0,0,0
+text-table,same,0.2.0,0.2.0,0,0
+through,same,2.3.8,2.3.8,0,0
+tiny-relative-date,same,1.3.0,1.3.0,0,0
+tinyexec,versions changed,0.3.1,0.3.2,1,1
+to-fast-properties,same,2.0.0,2.0.0,0,0
+to-regex-range,same,5.0.1,5.0.1,0,0
+tough-cookie,same,4.1.4,4.1.4,0,0
+tr46,same,0.0.3 5.0.0,0.0.3 5.0.0,0,0
+treeverse,same,3.0.0,3.0.0,0,0
+treport,same,3.0.4,3.0.4,0,0
+trim-lines,same,3.0.1,3.0.1,0,0
+trim-newlines,same,3.0.1,3.0.1,0,0
+trivial-deferred,same,1.1.2,1.1.2,0,0
+trough,same,2.2.0,2.2.0,0,0
+tsconfig-paths,same,3.15.0,3.15.0,0,0
+tuf-js,same,2.2.1 3.0.1,2.2.1 3.0.1,0,0
+tunnel,same,0.0.6,0.0.6,0,0
+type-check,same,0.4.0,0.4.0,0,0
+type-fest,same,0.12.0 0.18.1 0.20.2 0.21.3 0.6.0 0.8.1 3.13.1,0.12.0 0.18.1 0.20.2 0.21.3 0.6.0 0.8.1 3.13.1,0,0
+typed-array-buffer,versions changed,1.0.2,1.0.3,1,1
+typed-array-byte-length,versions changed,1.0.1,1.0.3,1,1
+typed-array-byte-offset,versions changed,1.0.3,1.0.4,1,1
+typed-array-length,same,1.0.7,1.0.7,0,0
+typedarray-to-buffer,same,3.1.5,3.1.5,0,0
+typescript,versions changed,4.9.5 5.7.2,4.9.5 5.7.3,1,1
+uglify-js,same,3.19.3,3.19.3,0,0
+unbox-primitive,versions changed,1.0.2,1.1.0,1,1
+undici,versions changed,5.28.4 6.21.0,5.28.5 6.21.1,2,2
+undici-types,same,6.20.0,6.20.0,0,0
+unicode-length,same,2.1.0,2.1.0,0,0
+unicorn-magic,same,0.1.0,0.1.0,0,0
+unified,same,10.1.2 11.0.5,10.1.2 11.0.5,0,0
+unique-filename,same,3.0.0 4.0.0,3.0.0 4.0.0,0,0
+unique-slug,same,4.0.0 5.0.0,4.0.0 5.0.0,0,0
+unist-util-generated,same,2.0.1,2.0.1,0,0
+unist-util-is,same,4.1.0 5.2.1 6.0.0,4.1.0 5.2.1 6.0.0,0,0
+unist-util-position,same,4.0.4,4.0.4,0,0
+unist-util-stringify-position,same,3.0.3 4.0.0,3.0.3 4.0.0,0,0
+unist-util-visit,same,2.0.3 4.1.2 5.0.0,2.0.3 4.1.2 5.0.0,0,0
+unist-util-visit-parents,same,3.1.1 5.1.3 6.0.1,3.1.1 5.1.3 6.0.1,0,0
+universal-user-agent,same,6.0.1,6.0.1,0,0
+universalify,same,0.2.0,0.2.0,0,0
+update-browserslist-db,versions changed,1.0.13 1.1.1,1.0.13 1.1.2,1,1
+uri-js,same,4.4.1,4.4.1,0,0
+url-parse,same,1.5.10,1.5.10,0,0
+util-deprecate,same,1.0.2,1.0.2,0,0
+uuid,same,8.3.2,8.3.2,0,0
+uvu,same,0.5.6,0.5.6,0,0
+validate-npm-package-license,same,3.0.4,3.0.4,0,0
+validate-npm-package-name,same,5.0.1 6.0.0,5.0.1 6.0.0,0,0
+vfile,same,5.3.7 6.0.3,5.3.7 6.0.3,0,0
+vfile-location,same,4.1.0,4.1.0,0,0
+vfile-message,same,3.1.4 4.0.2,3.1.4 4.0.2,0,0
+w3c-xmlserializer,same,5.0.0,5.0.0,0,0
+walk-up-path,same,3.0.1 4.0.0,3.0.1 4.0.0,0,0
+web-namespaces,same,2.0.1,2.0.1,0,0
+webidl-conversions,same,3.0.1 7.0.0,3.0.1 7.0.0,0,0
+whatwg-encoding,same,3.1.1,3.1.1,0,0
+whatwg-mimetype,same,4.0.0,4.0.0,0,0
+whatwg-url,same,14.1.0 5.0.0,14.1.0 5.0.0,0,0
+which,same,2.0.2 4.0.0 5.0.0,2.0.2 4.0.0 5.0.0,0,0
+which-boxed-primitive,versions changed,1.1.0,1.1.1,1,1
+which-builtin-type,versions changed,1.2.0,1.2.1,1,1
+which-collection,same,1.0.2,1.0.2,0,0
+which-module,same,2.0.1,2.0.1,0,0
+which-typed-array,versions changed,1.1.16,1.1.18,1,1
+widest-line,same,3.1.0,3.1.0,0,0
+word-wrap,same,1.2.5,1.2.5,0,0
+wordwrap,same,1.0.0,1.0.0,0,0
+wrap-ansi,same,6.2.0 7.0.0 8.1.0,6.2.0 7.0.0 8.1.0,0,0
+wrappy,same,1.0.2,1.0.2,0,0
+write-file-atomic,same,3.0.3 5.0.1 6.0.0,3.0.3 5.0.1 6.0.0,0,0
+ws,same,7.5.9 8.18.0,7.5.9 8.18.0,0,0
+xml-name-validator,same,5.0.0,5.0.0,0,0
+xmlchars,same,2.2.0,2.2.0,0,0
+xpath,same,0.0.34,0.0.34,0,0
+y18n,same,4.0.3 5.0.8,4.0.3 5.0.8,0,0
+yallist,same,3.1.1 4.0.0 5.0.0,3.1.1 4.0.0 5.0.0,0,0
+yaml,versions changed,1.10.2 2.6.1,1.10.2 2.7.0,1,1
+yargs,same,15.4.1 16.2.0 17.7.2,15.4.1 16.2.0 17.7.2,0,0
+yargs-parser,same,18.1.3 20.2.9 21.1.1,18.1.3 20.2.9 21.1.1,0,0
+yocto-queue,same,0.1.0 1.1.1,0.1.0 1.1.1,0,0
+yoga-layout-prebuilt,same,1.10.0,1.10.0,0,0
+zwitch,same,2.0.4,2.0.4,0,0

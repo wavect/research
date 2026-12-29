@@ -1,0 +1,41 @@
+rule,id_reused,other_tenant,search_copy,unwanted_rows,valid_rows_removed,exact_match
+skip,False,False,False,1,0,False
+skip,False,False,True,2,0,False
+skip,False,True,False,1,0,False
+skip,False,True,True,2,0,False
+skip,True,False,False,1,0,False
+skip,True,False,True,2,0,False
+skip,True,True,False,1,0,False
+skip,True,True,True,2,0,False
+external,False,False,False,0,0,True
+external,False,False,True,0,0,True
+external,False,True,False,0,1,False
+external,False,True,True,0,2,False
+external,True,False,False,0,1,False
+external,True,False,True,0,2,False
+external,True,True,False,0,2,False
+external,True,True,True,0,4,False
+scoped,False,False,False,0,0,True
+scoped,False,False,True,0,0,True
+scoped,False,True,False,0,0,True
+scoped,False,True,True,0,0,True
+scoped,True,False,False,0,1,False
+scoped,True,False,True,0,2,False
+scoped,True,True,False,0,1,False
+scoped,True,True,True,0,2,False
+primary only,False,False,False,0,0,True
+primary only,False,False,True,1,0,False
+primary only,False,True,False,0,0,True
+primary only,False,True,True,1,0,False
+primary only,True,False,False,0,0,True
+primary only,True,False,True,1,0,False
+primary only,True,True,False,0,0,True
+primary only,True,True,True,1,0,False
+generation,False,False,False,0,0,True
+generation,False,False,True,0,0,True
+generation,False,True,False,0,0,True
+generation,False,True,True,0,0,True
+generation,True,False,False,0,0,True
+generation,True,False,True,0,0,True
+generation,True,True,False,0,0,True
+generation,True,True,True,0,0,True

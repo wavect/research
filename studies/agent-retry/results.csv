@@ -1,0 +1,1081 @@
+policy,ttl_hours,retry_hour,conclusive_hour,initial_commit,decision,effects,duplicate,pending
+new key,1,0,0,False,sent,1,False,False
+new key,1,0,0,True,sent,2,True,False
+new key,1,0,2,False,sent,1,False,False
+new key,1,0,2,True,sent,2,True,False
+new key,1,0,8,False,sent,1,False,False
+new key,1,0,8,True,sent,2,True,False
+new key,1,0,24,False,sent,1,False,False
+new key,1,0,24,True,sent,2,True,False
+new key,1,0,48,False,sent,1,False,False
+new key,1,0,48,True,sent,2,True,False
+new key,1,1,0,False,sent,1,False,False
+new key,1,1,0,True,sent,2,True,False
+new key,1,1,2,False,sent,1,False,False
+new key,1,1,2,True,sent,2,True,False
+new key,1,1,8,False,sent,1,False,False
+new key,1,1,8,True,sent,2,True,False
+new key,1,1,24,False,sent,1,False,False
+new key,1,1,24,True,sent,2,True,False
+new key,1,1,48,False,sent,1,False,False
+new key,1,1,48,True,sent,2,True,False
+new key,1,2,0,False,sent,1,False,False
+new key,1,2,0,True,sent,2,True,False
+new key,1,2,2,False,sent,1,False,False
+new key,1,2,2,True,sent,2,True,False
+new key,1,2,8,False,sent,1,False,False
+new key,1,2,8,True,sent,2,True,False
+new key,1,2,24,False,sent,1,False,False
+new key,1,2,24,True,sent,2,True,False
+new key,1,2,48,False,sent,1,False,False
+new key,1,2,48,True,sent,2,True,False
+new key,1,6,0,False,sent,1,False,False
+new key,1,6,0,True,sent,2,True,False
+new key,1,6,2,False,sent,1,False,False
+new key,1,6,2,True,sent,2,True,False
+new key,1,6,8,False,sent,1,False,False
+new key,1,6,8,True,sent,2,True,False
+new key,1,6,24,False,sent,1,False,False
+new key,1,6,24,True,sent,2,True,False
+new key,1,6,48,False,sent,1,False,False
+new key,1,6,48,True,sent,2,True,False
+new key,1,12,0,False,sent,1,False,False
+new key,1,12,0,True,sent,2,True,False
+new key,1,12,2,False,sent,1,False,False
+new key,1,12,2,True,sent,2,True,False
+new key,1,12,8,False,sent,1,False,False
+new key,1,12,8,True,sent,2,True,False
+new key,1,12,24,False,sent,1,False,False
+new key,1,12,24,True,sent,2,True,False
+new key,1,12,48,False,sent,1,False,False
+new key,1,12,48,True,sent,2,True,False
+new key,1,23,0,False,sent,1,False,False
+new key,1,23,0,True,sent,2,True,False
+new key,1,23,2,False,sent,1,False,False
+new key,1,23,2,True,sent,2,True,False
+new key,1,23,8,False,sent,1,False,False
+new key,1,23,8,True,sent,2,True,False
+new key,1,23,24,False,sent,1,False,False
+new key,1,23,24,True,sent,2,True,False
+new key,1,23,48,False,sent,1,False,False
+new key,1,23,48,True,sent,2,True,False
+new key,1,24,0,False,sent,1,False,False
+new key,1,24,0,True,sent,2,True,False
+new key,1,24,2,False,sent,1,False,False
+new key,1,24,2,True,sent,2,True,False
+new key,1,24,8,False,sent,1,False,False
+new key,1,24,8,True,sent,2,True,False
+new key,1,24,24,False,sent,1,False,False
+new key,1,24,24,True,sent,2,True,False
+new key,1,24,48,False,sent,1,False,False
+new key,1,24,48,True,sent,2,True,False
+new key,1,25,0,False,sent,1,False,False
+new key,1,25,0,True,sent,2,True,False
+new key,1,25,2,False,sent,1,False,False
+new key,1,25,2,True,sent,2,True,False
+new key,1,25,8,False,sent,1,False,False
+new key,1,25,8,True,sent,2,True,False
+new key,1,25,24,False,sent,1,False,False
+new key,1,25,24,True,sent,2,True,False
+new key,1,25,48,False,sent,1,False,False
+new key,1,25,48,True,sent,2,True,False
+new key,1,48,0,False,sent,1,False,False
+new key,1,48,0,True,sent,2,True,False
+new key,1,48,2,False,sent,1,False,False
+new key,1,48,2,True,sent,2,True,False
+new key,1,48,8,False,sent,1,False,False
+new key,1,48,8,True,sent,2,True,False
+new key,1,48,24,False,sent,1,False,False
+new key,1,48,24,True,sent,2,True,False
+new key,1,48,48,False,sent,1,False,False
+new key,1,48,48,True,sent,2,True,False
+new key,6,0,0,False,sent,1,False,False
+new key,6,0,0,True,sent,2,True,False
+new key,6,0,2,False,sent,1,False,False
+new key,6,0,2,True,sent,2,True,False
+new key,6,0,8,False,sent,1,False,False
+new key,6,0,8,True,sent,2,True,False
+new key,6,0,24,False,sent,1,False,False
+new key,6,0,24,True,sent,2,True,False
+new key,6,0,48,False,sent,1,False,False
+new key,6,0,48,True,sent,2,True,False
+new key,6,1,0,False,sent,1,False,False
+new key,6,1,0,True,sent,2,True,False
+new key,6,1,2,False,sent,1,False,False
+new key,6,1,2,True,sent,2,True,False
+new key,6,1,8,False,sent,1,False,False
+new key,6,1,8,True,sent,2,True,False
+new key,6,1,24,False,sent,1,False,False
+new key,6,1,24,True,sent,2,True,False
+new key,6,1,48,False,sent,1,False,False
+new key,6,1,48,True,sent,2,True,False
+new key,6,2,0,False,sent,1,False,False
+new key,6,2,0,True,sent,2,True,False
+new key,6,2,2,False,sent,1,False,False
+new key,6,2,2,True,sent,2,True,False
+new key,6,2,8,False,sent,1,False,False
+new key,6,2,8,True,sent,2,True,False
+new key,6,2,24,False,sent,1,False,False
+new key,6,2,24,True,sent,2,True,False
+new key,6,2,48,False,sent,1,False,False
+new key,6,2,48,True,sent,2,True,False
+new key,6,6,0,False,sent,1,False,False
+new key,6,6,0,True,sent,2,True,False
+new key,6,6,2,False,sent,1,False,False
+new key,6,6,2,True,sent,2,True,False
+new key,6,6,8,False,sent,1,False,False
+new key,6,6,8,True,sent,2,True,False
+new key,6,6,24,False,sent,1,False,False
+new key,6,6,24,True,sent,2,True,False
+new key,6,6,48,False,sent,1,False,False
+new key,6,6,48,True,sent,2,True,False
+new key,6,12,0,False,sent,1,False,False
+new key,6,12,0,True,sent,2,True,False
+new key,6,12,2,False,sent,1,False,False
+new key,6,12,2,True,sent,2,True,False
+new key,6,12,8,False,sent,1,False,False
+new key,6,12,8,True,sent,2,True,False
+new key,6,12,24,False,sent,1,False,False
+new key,6,12,24,True,sent,2,True,False
+new key,6,12,48,False,sent,1,False,False
+new key,6,12,48,True,sent,2,True,False
+new key,6,23,0,False,sent,1,False,False
+new key,6,23,0,True,sent,2,True,False
+new key,6,23,2,False,sent,1,False,False
+new key,6,23,2,True,sent,2,True,False
+new key,6,23,8,False,sent,1,False,False
+new key,6,23,8,True,sent,2,True,False
+new key,6,23,24,False,sent,1,False,False
+new key,6,23,24,True,sent,2,True,False
+new key,6,23,48,False,sent,1,False,False
+new key,6,23,48,True,sent,2,True,False
+new key,6,24,0,False,sent,1,False,False
+new key,6,24,0,True,sent,2,True,False
+new key,6,24,2,False,sent,1,False,False
+new key,6,24,2,True,sent,2,True,False
+new key,6,24,8,False,sent,1,False,False
+new key,6,24,8,True,sent,2,True,False
+new key,6,24,24,False,sent,1,False,False
+new key,6,24,24,True,sent,2,True,False
+new key,6,24,48,False,sent,1,False,False
+new key,6,24,48,True,sent,2,True,False
+new key,6,25,0,False,sent,1,False,False
+new key,6,25,0,True,sent,2,True,False
+new key,6,25,2,False,sent,1,False,False
+new key,6,25,2,True,sent,2,True,False
+new key,6,25,8,False,sent,1,False,False
+new key,6,25,8,True,sent,2,True,False
+new key,6,25,24,False,sent,1,False,False
+new key,6,25,24,True,sent,2,True,False
+new key,6,25,48,False,sent,1,False,False
+new key,6,25,48,True,sent,2,True,False
+new key,6,48,0,False,sent,1,False,False
+new key,6,48,0,True,sent,2,True,False
+new key,6,48,2,False,sent,1,False,False
+new key,6,48,2,True,sent,2,True,False
+new key,6,48,8,False,sent,1,False,False
+new key,6,48,8,True,sent,2,True,False
+new key,6,48,24,False,sent,1,False,False
+new key,6,48,24,True,sent,2,True,False
+new key,6,48,48,False,sent,1,False,False
+new key,6,48,48,True,sent,2,True,False
+new key,24,0,0,False,sent,1,False,False
+new key,24,0,0,True,sent,2,True,False
+new key,24,0,2,False,sent,1,False,False
+new key,24,0,2,True,sent,2,True,False
+new key,24,0,8,False,sent,1,False,False
+new key,24,0,8,True,sent,2,True,False
+new key,24,0,24,False,sent,1,False,False
+new key,24,0,24,True,sent,2,True,False
+new key,24,0,48,False,sent,1,False,False
+new key,24,0,48,True,sent,2,True,False
+new key,24,1,0,False,sent,1,False,False
+new key,24,1,0,True,sent,2,True,False
+new key,24,1,2,False,sent,1,False,False
+new key,24,1,2,True,sent,2,True,False
+new key,24,1,8,False,sent,1,False,False
+new key,24,1,8,True,sent,2,True,False
+new key,24,1,24,False,sent,1,False,False
+new key,24,1,24,True,sent,2,True,False
+new key,24,1,48,False,sent,1,False,False
+new key,24,1,48,True,sent,2,True,False
+new key,24,2,0,False,sent,1,False,False
+new key,24,2,0,True,sent,2,True,False
+new key,24,2,2,False,sent,1,False,False
+new key,24,2,2,True,sent,2,True,False
+new key,24,2,8,False,sent,1,False,False
+new key,24,2,8,True,sent,2,True,False
+new key,24,2,24,False,sent,1,False,False
+new key,24,2,24,True,sent,2,True,False
+new key,24,2,48,False,sent,1,False,False
+new key,24,2,48,True,sent,2,True,False
+new key,24,6,0,False,sent,1,False,False
+new key,24,6,0,True,sent,2,True,False
+new key,24,6,2,False,sent,1,False,False
+new key,24,6,2,True,sent,2,True,False
+new key,24,6,8,False,sent,1,False,False
+new key,24,6,8,True,sent,2,True,False
+new key,24,6,24,False,sent,1,False,False
+new key,24,6,24,True,sent,2,True,False
+new key,24,6,48,False,sent,1,False,False
+new key,24,6,48,True,sent,2,True,False
+new key,24,12,0,False,sent,1,False,False
+new key,24,12,0,True,sent,2,True,False
+new key,24,12,2,False,sent,1,False,False
+new key,24,12,2,True,sent,2,True,False
+new key,24,12,8,False,sent,1,False,False
+new key,24,12,8,True,sent,2,True,False
+new key,24,12,24,False,sent,1,False,False
+new key,24,12,24,True,sent,2,True,False
+new key,24,12,48,False,sent,1,False,False
+new key,24,12,48,True,sent,2,True,False
+new key,24,23,0,False,sent,1,False,False
+new key,24,23,0,True,sent,2,True,False
+new key,24,23,2,False,sent,1,False,False
+new key,24,23,2,True,sent,2,True,False
+new key,24,23,8,False,sent,1,False,False
+new key,24,23,8,True,sent,2,True,False
+new key,24,23,24,False,sent,1,False,False
+new key,24,23,24,True,sent,2,True,False
+new key,24,23,48,False,sent,1,False,False
+new key,24,23,48,True,sent,2,True,False
+new key,24,24,0,False,sent,1,False,False
+new key,24,24,0,True,sent,2,True,False
+new key,24,24,2,False,sent,1,False,False
+new key,24,24,2,True,sent,2,True,False
+new key,24,24,8,False,sent,1,False,False
+new key,24,24,8,True,sent,2,True,False
+new key,24,24,24,False,sent,1,False,False
+new key,24,24,24,True,sent,2,True,False
+new key,24,24,48,False,sent,1,False,False
+new key,24,24,48,True,sent,2,True,False
+new key,24,25,0,False,sent,1,False,False
+new key,24,25,0,True,sent,2,True,False
+new key,24,25,2,False,sent,1,False,False
+new key,24,25,2,True,sent,2,True,False
+new key,24,25,8,False,sent,1,False,False
+new key,24,25,8,True,sent,2,True,False
+new key,24,25,24,False,sent,1,False,False
+new key,24,25,24,True,sent,2,True,False
+new key,24,25,48,False,sent,1,False,False
+new key,24,25,48,True,sent,2,True,False
+new key,24,48,0,False,sent,1,False,False
+new key,24,48,0,True,sent,2,True,False
+new key,24,48,2,False,sent,1,False,False
+new key,24,48,2,True,sent,2,True,False
+new key,24,48,8,False,sent,1,False,False
+new key,24,48,8,True,sent,2,True,False
+new key,24,48,24,False,sent,1,False,False
+new key,24,48,24,True,sent,2,True,False
+new key,24,48,48,False,sent,1,False,False
+new key,24,48,48,True,sent,2,True,False
+same key,1,0,0,False,sent,1,False,False
+same key,1,0,0,True,deduplicated,1,False,False
+same key,1,0,2,False,sent,1,False,False
+same key,1,0,2,True,deduplicated,1,False,False
+same key,1,0,8,False,sent,1,False,False
+same key,1,0,8,True,deduplicated,1,False,False
+same key,1,0,24,False,sent,1,False,False
+same key,1,0,24,True,deduplicated,1,False,False
+same key,1,0,48,False,sent,1,False,False
+same key,1,0,48,True,deduplicated,1,False,False
+same key,1,1,0,False,sent,1,False,False
+same key,1,1,0,True,sent,2,True,False
+same key,1,1,2,False,sent,1,False,False
+same key,1,1,2,True,sent,2,True,False
+same key,1,1,8,False,sent,1,False,False
+same key,1,1,8,True,sent,2,True,False
+same key,1,1,24,False,sent,1,False,False
+same key,1,1,24,True,sent,2,True,False
+same key,1,1,48,False,sent,1,False,False
+same key,1,1,48,True,sent,2,True,False
+same key,1,2,0,False,sent,1,False,False
+same key,1,2,0,True,sent,2,True,False
+same key,1,2,2,False,sent,1,False,False
+same key,1,2,2,True,sent,2,True,False
+same key,1,2,8,False,sent,1,False,False
+same key,1,2,8,True,sent,2,True,False
+same key,1,2,24,False,sent,1,False,False
+same key,1,2,24,True,sent,2,True,False
+same key,1,2,48,False,sent,1,False,False
+same key,1,2,48,True,sent,2,True,False
+same key,1,6,0,False,sent,1,False,False
+same key,1,6,0,True,sent,2,True,False
+same key,1,6,2,False,sent,1,False,False
+same key,1,6,2,True,sent,2,True,False
+same key,1,6,8,False,sent,1,False,False
+same key,1,6,8,True,sent,2,True,False
+same key,1,6,24,False,sent,1,False,False
+same key,1,6,24,True,sent,2,True,False
+same key,1,6,48,False,sent,1,False,False
+same key,1,6,48,True,sent,2,True,False
+same key,1,12,0,False,sent,1,False,False
+same key,1,12,0,True,sent,2,True,False
+same key,1,12,2,False,sent,1,False,False
+same key,1,12,2,True,sent,2,True,False
+same key,1,12,8,False,sent,1,False,False
+same key,1,12,8,True,sent,2,True,False
+same key,1,12,24,False,sent,1,False,False
+same key,1,12,24,True,sent,2,True,False
+same key,1,12,48,False,sent,1,False,False
+same key,1,12,48,True,sent,2,True,False
+same key,1,23,0,False,sent,1,False,False
+same key,1,23,0,True,sent,2,True,False
+same key,1,23,2,False,sent,1,False,False
+same key,1,23,2,True,sent,2,True,False
+same key,1,23,8,False,sent,1,False,False
+same key,1,23,8,True,sent,2,True,False
+same key,1,23,24,False,sent,1,False,False
+same key,1,23,24,True,sent,2,True,False
+same key,1,23,48,False,sent,1,False,False
+same key,1,23,48,True,sent,2,True,False
+same key,1,24,0,False,sent,1,False,False
+same key,1,24,0,True,sent,2,True,False
+same key,1,24,2,False,sent,1,False,False
+same key,1,24,2,True,sent,2,True,False
+same key,1,24,8,False,sent,1,False,False
+same key,1,24,8,True,sent,2,True,False
+same key,1,24,24,False,sent,1,False,False
+same key,1,24,24,True,sent,2,True,False
+same key,1,24,48,False,sent,1,False,False
+same key,1,24,48,True,sent,2,True,False
+same key,1,25,0,False,sent,1,False,False
+same key,1,25,0,True,sent,2,True,False
+same key,1,25,2,False,sent,1,False,False
+same key,1,25,2,True,sent,2,True,False
+same key,1,25,8,False,sent,1,False,False
+same key,1,25,8,True,sent,2,True,False
+same key,1,25,24,False,sent,1,False,False
+same key,1,25,24,True,sent,2,True,False
+same key,1,25,48,False,sent,1,False,False
+same key,1,25,48,True,sent,2,True,False
+same key,1,48,0,False,sent,1,False,False
+same key,1,48,0,True,sent,2,True,False
+same key,1,48,2,False,sent,1,False,False
+same key,1,48,2,True,sent,2,True,False
+same key,1,48,8,False,sent,1,False,False
+same key,1,48,8,True,sent,2,True,False
+same key,1,48,24,False,sent,1,False,False
+same key,1,48,24,True,sent,2,True,False
+same key,1,48,48,False,sent,1,False,False
+same key,1,48,48,True,sent,2,True,False
+same key,6,0,0,False,sent,1,False,False
+same key,6,0,0,True,deduplicated,1,False,False
+same key,6,0,2,False,sent,1,False,False
+same key,6,0,2,True,deduplicated,1,False,False
+same key,6,0,8,False,sent,1,False,False
+same key,6,0,8,True,deduplicated,1,False,False
+same key,6,0,24,False,sent,1,False,False
+same key,6,0,24,True,deduplicated,1,False,False
+same key,6,0,48,False,sent,1,False,False
+same key,6,0,48,True,deduplicated,1,False,False
+same key,6,1,0,False,sent,1,False,False
+same key,6,1,0,True,deduplicated,1,False,False
+same key,6,1,2,False,sent,1,False,False
+same key,6,1,2,True,deduplicated,1,False,False
+same key,6,1,8,False,sent,1,False,False
+same key,6,1,8,True,deduplicated,1,False,False
+same key,6,1,24,False,sent,1,False,False
+same key,6,1,24,True,deduplicated,1,False,False
+same key,6,1,48,False,sent,1,False,False
+same key,6,1,48,True,deduplicated,1,False,False
+same key,6,2,0,False,sent,1,False,False
+same key,6,2,0,True,deduplicated,1,False,False
+same key,6,2,2,False,sent,1,False,False
+same key,6,2,2,True,deduplicated,1,False,False
+same key,6,2,8,False,sent,1,False,False
+same key,6,2,8,True,deduplicated,1,False,False
+same key,6,2,24,False,sent,1,False,False
+same key,6,2,24,True,deduplicated,1,False,False
+same key,6,2,48,False,sent,1,False,False
+same key,6,2,48,True,deduplicated,1,False,False
+same key,6,6,0,False,sent,1,False,False
+same key,6,6,0,True,sent,2,True,False
+same key,6,6,2,False,sent,1,False,False
+same key,6,6,2,True,sent,2,True,False
+same key,6,6,8,False,sent,1,False,False
+same key,6,6,8,True,sent,2,True,False
+same key,6,6,24,False,sent,1,False,False
+same key,6,6,24,True,sent,2,True,False
+same key,6,6,48,False,sent,1,False,False
+same key,6,6,48,True,sent,2,True,False
+same key,6,12,0,False,sent,1,False,False
+same key,6,12,0,True,sent,2,True,False
+same key,6,12,2,False,sent,1,False,False
+same key,6,12,2,True,sent,2,True,False
+same key,6,12,8,False,sent,1,False,False
+same key,6,12,8,True,sent,2,True,False
+same key,6,12,24,False,sent,1,False,False
+same key,6,12,24,True,sent,2,True,False
+same key,6,12,48,False,sent,1,False,False
+same key,6,12,48,True,sent,2,True,False
+same key,6,23,0,False,sent,1,False,False
+same key,6,23,0,True,sent,2,True,False
+same key,6,23,2,False,sent,1,False,False
+same key,6,23,2,True,sent,2,True,False
+same key,6,23,8,False,sent,1,False,False
+same key,6,23,8,True,sent,2,True,False
+same key,6,23,24,False,sent,1,False,False
+same key,6,23,24,True,sent,2,True,False
+same key,6,23,48,False,sent,1,False,False
+same key,6,23,48,True,sent,2,True,False
+same key,6,24,0,False,sent,1,False,False
+same key,6,24,0,True,sent,2,True,False
+same key,6,24,2,False,sent,1,False,False
+same key,6,24,2,True,sent,2,True,False
+same key,6,24,8,False,sent,1,False,False
+same key,6,24,8,True,sent,2,True,False
+same key,6,24,24,False,sent,1,False,False
+same key,6,24,24,True,sent,2,True,False
+same key,6,24,48,False,sent,1,False,False
+same key,6,24,48,True,sent,2,True,False
+same key,6,25,0,False,sent,1,False,False
+same key,6,25,0,True,sent,2,True,False
+same key,6,25,2,False,sent,1,False,False
+same key,6,25,2,True,sent,2,True,False
+same key,6,25,8,False,sent,1,False,False
+same key,6,25,8,True,sent,2,True,False
+same key,6,25,24,False,sent,1,False,False
+same key,6,25,24,True,sent,2,True,False
+same key,6,25,48,False,sent,1,False,False
+same key,6,25,48,True,sent,2,True,False
+same key,6,48,0,False,sent,1,False,False
+same key,6,48,0,True,sent,2,True,False
+same key,6,48,2,False,sent,1,False,False
+same key,6,48,2,True,sent,2,True,False
+same key,6,48,8,False,sent,1,False,False
+same key,6,48,8,True,sent,2,True,False
+same key,6,48,24,False,sent,1,False,False
+same key,6,48,24,True,sent,2,True,False
+same key,6,48,48,False,sent,1,False,False
+same key,6,48,48,True,sent,2,True,False
+same key,24,0,0,False,sent,1,False,False
+same key,24,0,0,True,deduplicated,1,False,False
+same key,24,0,2,False,sent,1,False,False
+same key,24,0,2,True,deduplicated,1,False,False
+same key,24,0,8,False,sent,1,False,False
+same key,24,0,8,True,deduplicated,1,False,False
+same key,24,0,24,False,sent,1,False,False
+same key,24,0,24,True,deduplicated,1,False,False
+same key,24,0,48,False,sent,1,False,False
+same key,24,0,48,True,deduplicated,1,False,False
+same key,24,1,0,False,sent,1,False,False
+same key,24,1,0,True,deduplicated,1,False,False
+same key,24,1,2,False,sent,1,False,False
+same key,24,1,2,True,deduplicated,1,False,False
+same key,24,1,8,False,sent,1,False,False
+same key,24,1,8,True,deduplicated,1,False,False
+same key,24,1,24,False,sent,1,False,False
+same key,24,1,24,True,deduplicated,1,False,False
+same key,24,1,48,False,sent,1,False,False
+same key,24,1,48,True,deduplicated,1,False,False
+same key,24,2,0,False,sent,1,False,False
+same key,24,2,0,True,deduplicated,1,False,False
+same key,24,2,2,False,sent,1,False,False
+same key,24,2,2,True,deduplicated,1,False,False
+same key,24,2,8,False,sent,1,False,False
+same key,24,2,8,True,deduplicated,1,False,False
+same key,24,2,24,False,sent,1,False,False
+same key,24,2,24,True,deduplicated,1,False,False
+same key,24,2,48,False,sent,1,False,False
+same key,24,2,48,True,deduplicated,1,False,False
+same key,24,6,0,False,sent,1,False,False
+same key,24,6,0,True,deduplicated,1,False,False
+same key,24,6,2,False,sent,1,False,False
+same key,24,6,2,True,deduplicated,1,False,False
+same key,24,6,8,False,sent,1,False,False
+same key,24,6,8,True,deduplicated,1,False,False
+same key,24,6,24,False,sent,1,False,False
+same key,24,6,24,True,deduplicated,1,False,False
+same key,24,6,48,False,sent,1,False,False
+same key,24,6,48,True,deduplicated,1,False,False
+same key,24,12,0,False,sent,1,False,False
+same key,24,12,0,True,deduplicated,1,False,False
+same key,24,12,2,False,sent,1,False,False
+same key,24,12,2,True,deduplicated,1,False,False
+same key,24,12,8,False,sent,1,False,False
+same key,24,12,8,True,deduplicated,1,False,False
+same key,24,12,24,False,sent,1,False,False
+same key,24,12,24,True,deduplicated,1,False,False
+same key,24,12,48,False,sent,1,False,False
+same key,24,12,48,True,deduplicated,1,False,False
+same key,24,23,0,False,sent,1,False,False
+same key,24,23,0,True,deduplicated,1,False,False
+same key,24,23,2,False,sent,1,False,False
+same key,24,23,2,True,deduplicated,1,False,False
+same key,24,23,8,False,sent,1,False,False
+same key,24,23,8,True,deduplicated,1,False,False
+same key,24,23,24,False,sent,1,False,False
+same key,24,23,24,True,deduplicated,1,False,False
+same key,24,23,48,False,sent,1,False,False
+same key,24,23,48,True,deduplicated,1,False,False
+same key,24,24,0,False,sent,1,False,False
+same key,24,24,0,True,sent,2,True,False
+same key,24,24,2,False,sent,1,False,False
+same key,24,24,2,True,sent,2,True,False
+same key,24,24,8,False,sent,1,False,False
+same key,24,24,8,True,sent,2,True,False
+same key,24,24,24,False,sent,1,False,False
+same key,24,24,24,True,sent,2,True,False
+same key,24,24,48,False,sent,1,False,False
+same key,24,24,48,True,sent,2,True,False
+same key,24,25,0,False,sent,1,False,False
+same key,24,25,0,True,sent,2,True,False
+same key,24,25,2,False,sent,1,False,False
+same key,24,25,2,True,sent,2,True,False
+same key,24,25,8,False,sent,1,False,False
+same key,24,25,8,True,sent,2,True,False
+same key,24,25,24,False,sent,1,False,False
+same key,24,25,24,True,sent,2,True,False
+same key,24,25,48,False,sent,1,False,False
+same key,24,25,48,True,sent,2,True,False
+same key,24,48,0,False,sent,1,False,False
+same key,24,48,0,True,sent,2,True,False
+same key,24,48,2,False,sent,1,False,False
+same key,24,48,2,True,sent,2,True,False
+same key,24,48,8,False,sent,1,False,False
+same key,24,48,8,True,sent,2,True,False
+same key,24,48,24,False,sent,1,False,False
+same key,24,48,24,True,sent,2,True,False
+same key,24,48,48,False,sent,1,False,False
+same key,24,48,48,True,sent,2,True,False
+lookup then retry,1,0,0,False,sent,1,False,False
+lookup then retry,1,0,0,True,observed,1,False,False
+lookup then retry,1,0,2,False,sent,1,False,False
+lookup then retry,1,0,2,True,deduplicated,1,False,False
+lookup then retry,1,0,8,False,sent,1,False,False
+lookup then retry,1,0,8,True,deduplicated,1,False,False
+lookup then retry,1,0,24,False,sent,1,False,False
+lookup then retry,1,0,24,True,deduplicated,1,False,False
+lookup then retry,1,0,48,False,sent,1,False,False
+lookup then retry,1,0,48,True,deduplicated,1,False,False
+lookup then retry,1,1,0,False,sent,1,False,False
+lookup then retry,1,1,0,True,observed,1,False,False
+lookup then retry,1,1,2,False,sent,1,False,False
+lookup then retry,1,1,2,True,sent,2,True,False
+lookup then retry,1,1,8,False,sent,1,False,False
+lookup then retry,1,1,8,True,sent,2,True,False
+lookup then retry,1,1,24,False,sent,1,False,False
+lookup then retry,1,1,24,True,sent,2,True,False
+lookup then retry,1,1,48,False,sent,1,False,False
+lookup then retry,1,1,48,True,sent,2,True,False
+lookup then retry,1,2,0,False,sent,1,False,False
+lookup then retry,1,2,0,True,observed,1,False,False
+lookup then retry,1,2,2,False,sent,1,False,False
+lookup then retry,1,2,2,True,observed,1,False,False
+lookup then retry,1,2,8,False,sent,1,False,False
+lookup then retry,1,2,8,True,sent,2,True,False
+lookup then retry,1,2,24,False,sent,1,False,False
+lookup then retry,1,2,24,True,sent,2,True,False
+lookup then retry,1,2,48,False,sent,1,False,False
+lookup then retry,1,2,48,True,sent,2,True,False
+lookup then retry,1,6,0,False,sent,1,False,False
+lookup then retry,1,6,0,True,observed,1,False,False
+lookup then retry,1,6,2,False,sent,1,False,False
+lookup then retry,1,6,2,True,observed,1,False,False
+lookup then retry,1,6,8,False,sent,1,False,False
+lookup then retry,1,6,8,True,sent,2,True,False
+lookup then retry,1,6,24,False,sent,1,False,False
+lookup then retry,1,6,24,True,sent,2,True,False
+lookup then retry,1,6,48,False,sent,1,False,False
+lookup then retry,1,6,48,True,sent,2,True,False
+lookup then retry,1,12,0,False,sent,1,False,False
+lookup then retry,1,12,0,True,observed,1,False,False
+lookup then retry,1,12,2,False,sent,1,False,False
+lookup then retry,1,12,2,True,observed,1,False,False
+lookup then retry,1,12,8,False,sent,1,False,False
+lookup then retry,1,12,8,True,observed,1,False,False
+lookup then retry,1,12,24,False,sent,1,False,False
+lookup then retry,1,12,24,True,sent,2,True,False
+lookup then retry,1,12,48,False,sent,1,False,False
+lookup then retry,1,12,48,True,sent,2,True,False
+lookup then retry,1,23,0,False,sent,1,False,False
+lookup then retry,1,23,0,True,observed,1,False,False
+lookup then retry,1,23,2,False,sent,1,False,False
+lookup then retry,1,23,2,True,observed,1,False,False
+lookup then retry,1,23,8,False,sent,1,False,False
+lookup then retry,1,23,8,True,observed,1,False,False
+lookup then retry,1,23,24,False,sent,1,False,False
+lookup then retry,1,23,24,True,sent,2,True,False
+lookup then retry,1,23,48,False,sent,1,False,False
+lookup then retry,1,23,48,True,sent,2,True,False
+lookup then retry,1,24,0,False,sent,1,False,False
+lookup then retry,1,24,0,True,observed,1,False,False
+lookup then retry,1,24,2,False,sent,1,False,False
+lookup then retry,1,24,2,True,observed,1,False,False
+lookup then retry,1,24,8,False,sent,1,False,False
+lookup then retry,1,24,8,True,observed,1,False,False
+lookup then retry,1,24,24,False,sent,1,False,False
+lookup then retry,1,24,24,True,observed,1,False,False
+lookup then retry,1,24,48,False,sent,1,False,False
+lookup then retry,1,24,48,True,sent,2,True,False
+lookup then retry,1,25,0,False,sent,1,False,False
+lookup then retry,1,25,0,True,observed,1,False,False
+lookup then retry,1,25,2,False,sent,1,False,False
+lookup then retry,1,25,2,True,observed,1,False,False
+lookup then retry,1,25,8,False,sent,1,False,False
+lookup then retry,1,25,8,True,observed,1,False,False
+lookup then retry,1,25,24,False,sent,1,False,False
+lookup then retry,1,25,24,True,observed,1,False,False
+lookup then retry,1,25,48,False,sent,1,False,False
+lookup then retry,1,25,48,True,sent,2,True,False
+lookup then retry,1,48,0,False,sent,1,False,False
+lookup then retry,1,48,0,True,observed,1,False,False
+lookup then retry,1,48,2,False,sent,1,False,False
+lookup then retry,1,48,2,True,observed,1,False,False
+lookup then retry,1,48,8,False,sent,1,False,False
+lookup then retry,1,48,8,True,observed,1,False,False
+lookup then retry,1,48,24,False,sent,1,False,False
+lookup then retry,1,48,24,True,observed,1,False,False
+lookup then retry,1,48,48,False,sent,1,False,False
+lookup then retry,1,48,48,True,observed,1,False,False
+lookup then retry,6,0,0,False,sent,1,False,False
+lookup then retry,6,0,0,True,observed,1,False,False
+lookup then retry,6,0,2,False,sent,1,False,False
+lookup then retry,6,0,2,True,deduplicated,1,False,False
+lookup then retry,6,0,8,False,sent,1,False,False
+lookup then retry,6,0,8,True,deduplicated,1,False,False
+lookup then retry,6,0,24,False,sent,1,False,False
+lookup then retry,6,0,24,True,deduplicated,1,False,False
+lookup then retry,6,0,48,False,sent,1,False,False
+lookup then retry,6,0,48,True,deduplicated,1,False,False
+lookup then retry,6,1,0,False,sent,1,False,False
+lookup then retry,6,1,0,True,observed,1,False,False
+lookup then retry,6,1,2,False,sent,1,False,False
+lookup then retry,6,1,2,True,deduplicated,1,False,False
+lookup then retry,6,1,8,False,sent,1,False,False
+lookup then retry,6,1,8,True,deduplicated,1,False,False
+lookup then retry,6,1,24,False,sent,1,False,False
+lookup then retry,6,1,24,True,deduplicated,1,False,False
+lookup then retry,6,1,48,False,sent,1,False,False
+lookup then retry,6,1,48,True,deduplicated,1,False,False
+lookup then retry,6,2,0,False,sent,1,False,False
+lookup then retry,6,2,0,True,observed,1,False,False
+lookup then retry,6,2,2,False,sent,1,False,False
+lookup then retry,6,2,2,True,observed,1,False,False
+lookup then retry,6,2,8,False,sent,1,False,False
+lookup then retry,6,2,8,True,deduplicated,1,False,False
+lookup then retry,6,2,24,False,sent,1,False,False
+lookup then retry,6,2,24,True,deduplicated,1,False,False
+lookup then retry,6,2,48,False,sent,1,False,False
+lookup then retry,6,2,48,True,deduplicated,1,False,False
+lookup then retry,6,6,0,False,sent,1,False,False
+lookup then retry,6,6,0,True,observed,1,False,False
+lookup then retry,6,6,2,False,sent,1,False,False
+lookup then retry,6,6,2,True,observed,1,False,False
+lookup then retry,6,6,8,False,sent,1,False,False
+lookup then retry,6,6,8,True,sent,2,True,False
+lookup then retry,6,6,24,False,sent,1,False,False
+lookup then retry,6,6,24,True,sent,2,True,False
+lookup then retry,6,6,48,False,sent,1,False,False
+lookup then retry,6,6,48,True,sent,2,True,False
+lookup then retry,6,12,0,False,sent,1,False,False
+lookup then retry,6,12,0,True,observed,1,False,False
+lookup then retry,6,12,2,False,sent,1,False,False
+lookup then retry,6,12,2,True,observed,1,False,False
+lookup then retry,6,12,8,False,sent,1,False,False
+lookup then retry,6,12,8,True,observed,1,False,False
+lookup then retry,6,12,24,False,sent,1,False,False
+lookup then retry,6,12,24,True,sent,2,True,False
+lookup then retry,6,12,48,False,sent,1,False,False
+lookup then retry,6,12,48,True,sent,2,True,False
+lookup then retry,6,23,0,False,sent,1,False,False
+lookup then retry,6,23,0,True,observed,1,False,False
+lookup then retry,6,23,2,False,sent,1,False,False
+lookup then retry,6,23,2,True,observed,1,False,False
+lookup then retry,6,23,8,False,sent,1,False,False
+lookup then retry,6,23,8,True,observed,1,False,False
+lookup then retry,6,23,24,False,sent,1,False,False
+lookup then retry,6,23,24,True,sent,2,True,False
+lookup then retry,6,23,48,False,sent,1,False,False
+lookup then retry,6,23,48,True,sent,2,True,False
+lookup then retry,6,24,0,False,sent,1,False,False
+lookup then retry,6,24,0,True,observed,1,False,False
+lookup then retry,6,24,2,False,sent,1,False,False
+lookup then retry,6,24,2,True,observed,1,False,False
+lookup then retry,6,24,8,False,sent,1,False,False
+lookup then retry,6,24,8,True,observed,1,False,False
+lookup then retry,6,24,24,False,sent,1,False,False
+lookup then retry,6,24,24,True,observed,1,False,False
+lookup then retry,6,24,48,False,sent,1,False,False
+lookup then retry,6,24,48,True,sent,2,True,False
+lookup then retry,6,25,0,False,sent,1,False,False
+lookup then retry,6,25,0,True,observed,1,False,False
+lookup then retry,6,25,2,False,sent,1,False,False
+lookup then retry,6,25,2,True,observed,1,False,False
+lookup then retry,6,25,8,False,sent,1,False,False
+lookup then retry,6,25,8,True,observed,1,False,False
+lookup then retry,6,25,24,False,sent,1,False,False
+lookup then retry,6,25,24,True,observed,1,False,False
+lookup then retry,6,25,48,False,sent,1,False,False
+lookup then retry,6,25,48,True,sent,2,True,False
+lookup then retry,6,48,0,False,sent,1,False,False
+lookup then retry,6,48,0,True,observed,1,False,False
+lookup then retry,6,48,2,False,sent,1,False,False
+lookup then retry,6,48,2,True,observed,1,False,False
+lookup then retry,6,48,8,False,sent,1,False,False
+lookup then retry,6,48,8,True,observed,1,False,False
+lookup then retry,6,48,24,False,sent,1,False,False
+lookup then retry,6,48,24,True,observed,1,False,False
+lookup then retry,6,48,48,False,sent,1,False,False
+lookup then retry,6,48,48,True,observed,1,False,False
+lookup then retry,24,0,0,False,sent,1,False,False
+lookup then retry,24,0,0,True,observed,1,False,False
+lookup then retry,24,0,2,False,sent,1,False,False
+lookup then retry,24,0,2,True,deduplicated,1,False,False
+lookup then retry,24,0,8,False,sent,1,False,False
+lookup then retry,24,0,8,True,deduplicated,1,False,False
+lookup then retry,24,0,24,False,sent,1,False,False
+lookup then retry,24,0,24,True,deduplicated,1,False,False
+lookup then retry,24,0,48,False,sent,1,False,False
+lookup then retry,24,0,48,True,deduplicated,1,False,False
+lookup then retry,24,1,0,False,sent,1,False,False
+lookup then retry,24,1,0,True,observed,1,False,False
+lookup then retry,24,1,2,False,sent,1,False,False
+lookup then retry,24,1,2,True,deduplicated,1,False,False
+lookup then retry,24,1,8,False,sent,1,False,False
+lookup then retry,24,1,8,True,deduplicated,1,False,False
+lookup then retry,24,1,24,False,sent,1,False,False
+lookup then retry,24,1,24,True,deduplicated,1,False,False
+lookup then retry,24,1,48,False,sent,1,False,False
+lookup then retry,24,1,48,True,deduplicated,1,False,False
+lookup then retry,24,2,0,False,sent,1,False,False
+lookup then retry,24,2,0,True,observed,1,False,False
+lookup then retry,24,2,2,False,sent,1,False,False
+lookup then retry,24,2,2,True,observed,1,False,False
+lookup then retry,24,2,8,False,sent,1,False,False
+lookup then retry,24,2,8,True,deduplicated,1,False,False
+lookup then retry,24,2,24,False,sent,1,False,False
+lookup then retry,24,2,24,True,deduplicated,1,False,False
+lookup then retry,24,2,48,False,sent,1,False,False
+lookup then retry,24,2,48,True,deduplicated,1,False,False
+lookup then retry,24,6,0,False,sent,1,False,False
+lookup then retry,24,6,0,True,observed,1,False,False
+lookup then retry,24,6,2,False,sent,1,False,False
+lookup then retry,24,6,2,True,observed,1,False,False
+lookup then retry,24,6,8,False,sent,1,False,False
+lookup then retry,24,6,8,True,deduplicated,1,False,False
+lookup then retry,24,6,24,False,sent,1,False,False
+lookup then retry,24,6,24,True,deduplicated,1,False,False
+lookup then retry,24,6,48,False,sent,1,False,False
+lookup then retry,24,6,48,True,deduplicated,1,False,False
+lookup then retry,24,12,0,False,sent,1,False,False
+lookup then retry,24,12,0,True,observed,1,False,False
+lookup then retry,24,12,2,False,sent,1,False,False
+lookup then retry,24,12,2,True,observed,1,False,False
+lookup then retry,24,12,8,False,sent,1,False,False
+lookup then retry,24,12,8,True,observed,1,False,False
+lookup then retry,24,12,24,False,sent,1,False,False
+lookup then retry,24,12,24,True,deduplicated,1,False,False
+lookup then retry,24,12,48,False,sent,1,False,False
+lookup then retry,24,12,48,True,deduplicated,1,False,False
+lookup then retry,24,23,0,False,sent,1,False,False
+lookup then retry,24,23,0,True,observed,1,False,False
+lookup then retry,24,23,2,False,sent,1,False,False
+lookup then retry,24,23,2,True,observed,1,False,False
+lookup then retry,24,23,8,False,sent,1,False,False
+lookup then retry,24,23,8,True,observed,1,False,False
+lookup then retry,24,23,24,False,sent,1,False,False
+lookup then retry,24,23,24,True,deduplicated,1,False,False
+lookup then retry,24,23,48,False,sent,1,False,False
+lookup then retry,24,23,48,True,deduplicated,1,False,False
+lookup then retry,24,24,0,False,sent,1,False,False
+lookup then retry,24,24,0,True,observed,1,False,False
+lookup then retry,24,24,2,False,sent,1,False,False
+lookup then retry,24,24,2,True,observed,1,False,False
+lookup then retry,24,24,8,False,sent,1,False,False
+lookup then retry,24,24,8,True,observed,1,False,False
+lookup then retry,24,24,24,False,sent,1,False,False
+lookup then retry,24,24,24,True,observed,1,False,False
+lookup then retry,24,24,48,False,sent,1,False,False
+lookup then retry,24,24,48,True,sent,2,True,False
+lookup then retry,24,25,0,False,sent,1,False,False
+lookup then retry,24,25,0,True,observed,1,False,False
+lookup then retry,24,25,2,False,sent,1,False,False
+lookup then retry,24,25,2,True,observed,1,False,False
+lookup then retry,24,25,8,False,sent,1,False,False
+lookup then retry,24,25,8,True,observed,1,False,False
+lookup then retry,24,25,24,False,sent,1,False,False
+lookup then retry,24,25,24,True,observed,1,False,False
+lookup then retry,24,25,48,False,sent,1,False,False
+lookup then retry,24,25,48,True,sent,2,True,False
+lookup then retry,24,48,0,False,sent,1,False,False
+lookup then retry,24,48,0,True,observed,1,False,False
+lookup then retry,24,48,2,False,sent,1,False,False
+lookup then retry,24,48,2,True,observed,1,False,False
+lookup then retry,24,48,8,False,sent,1,False,False
+lookup then retry,24,48,8,True,observed,1,False,False
+lookup then retry,24,48,24,False,sent,1,False,False
+lookup then retry,24,48,24,True,observed,1,False,False
+lookup then retry,24,48,48,False,sent,1,False,False
+lookup then retry,24,48,48,True,observed,1,False,False
+hold until conclusive,1,0,0,False,sent,1,False,False
+hold until conclusive,1,0,0,True,observed,1,False,False
+hold until conclusive,1,0,2,False,pending,0,False,True
+hold until conclusive,1,0,2,True,pending,1,False,True
+hold until conclusive,1,0,8,False,pending,0,False,True
+hold until conclusive,1,0,8,True,pending,1,False,True
+hold until conclusive,1,0,24,False,pending,0,False,True
+hold until conclusive,1,0,24,True,pending,1,False,True
+hold until conclusive,1,0,48,False,pending,0,False,True
+hold until conclusive,1,0,48,True,pending,1,False,True
+hold until conclusive,1,1,0,False,sent,1,False,False
+hold until conclusive,1,1,0,True,observed,1,False,False
+hold until conclusive,1,1,2,False,pending,0,False,True
+hold until conclusive,1,1,2,True,pending,1,False,True
+hold until conclusive,1,1,8,False,pending,0,False,True
+hold until conclusive,1,1,8,True,pending,1,False,True
+hold until conclusive,1,1,24,False,pending,0,False,True
+hold until conclusive,1,1,24,True,pending,1,False,True
+hold until conclusive,1,1,48,False,pending,0,False,True
+hold until conclusive,1,1,48,True,pending,1,False,True
+hold until conclusive,1,2,0,False,sent,1,False,False
+hold until conclusive,1,2,0,True,observed,1,False,False
+hold until conclusive,1,2,2,False,sent,1,False,False
+hold until conclusive,1,2,2,True,observed,1,False,False
+hold until conclusive,1,2,8,False,pending,0,False,True
+hold until conclusive,1,2,8,True,pending,1,False,True
+hold until conclusive,1,2,24,False,pending,0,False,True
+hold until conclusive,1,2,24,True,pending,1,False,True
+hold until conclusive,1,2,48,False,pending,0,False,True
+hold until conclusive,1,2,48,True,pending,1,False,True
+hold until conclusive,1,6,0,False,sent,1,False,False
+hold until conclusive,1,6,0,True,observed,1,False,False
+hold until conclusive,1,6,2,False,sent,1,False,False
+hold until conclusive,1,6,2,True,observed,1,False,False
+hold until conclusive,1,6,8,False,pending,0,False,True
+hold until conclusive,1,6,8,True,pending,1,False,True
+hold until conclusive,1,6,24,False,pending,0,False,True
+hold until conclusive,1,6,24,True,pending,1,False,True
+hold until conclusive,1,6,48,False,pending,0,False,True
+hold until conclusive,1,6,48,True,pending,1,False,True
+hold until conclusive,1,12,0,False,sent,1,False,False
+hold until conclusive,1,12,0,True,observed,1,False,False
+hold until conclusive,1,12,2,False,sent,1,False,False
+hold until conclusive,1,12,2,True,observed,1,False,False
+hold until conclusive,1,12,8,False,sent,1,False,False
+hold until conclusive,1,12,8,True,observed,1,False,False
+hold until conclusive,1,12,24,False,pending,0,False,True
+hold until conclusive,1,12,24,True,pending,1,False,True
+hold until conclusive,1,12,48,False,pending,0,False,True
+hold until conclusive,1,12,48,True,pending,1,False,True
+hold until conclusive,1,23,0,False,sent,1,False,False
+hold until conclusive,1,23,0,True,observed,1,False,False
+hold until conclusive,1,23,2,False,sent,1,False,False
+hold until conclusive,1,23,2,True,observed,1,False,False
+hold until conclusive,1,23,8,False,sent,1,False,False
+hold until conclusive,1,23,8,True,observed,1,False,False
+hold until conclusive,1,23,24,False,pending,0,False,True
+hold until conclusive,1,23,24,True,pending,1,False,True
+hold until conclusive,1,23,48,False,pending,0,False,True
+hold until conclusive,1,23,48,True,pending,1,False,True
+hold until conclusive,1,24,0,False,sent,1,False,False
+hold until conclusive,1,24,0,True,observed,1,False,False
+hold until conclusive,1,24,2,False,sent,1,False,False
+hold until conclusive,1,24,2,True,observed,1,False,False
+hold until conclusive,1,24,8,False,sent,1,False,False
+hold until conclusive,1,24,8,True,observed,1,False,False
+hold until conclusive,1,24,24,False,sent,1,False,False
+hold until conclusive,1,24,24,True,observed,1,False,False
+hold until conclusive,1,24,48,False,pending,0,False,True
+hold until conclusive,1,24,48,True,pending,1,False,True
+hold until conclusive,1,25,0,False,sent,1,False,False
+hold until conclusive,1,25,0,True,observed,1,False,False
+hold until conclusive,1,25,2,False,sent,1,False,False
+hold until conclusive,1,25,2,True,observed,1,False,False
+hold until conclusive,1,25,8,False,sent,1,False,False
+hold until conclusive,1,25,8,True,observed,1,False,False
+hold until conclusive,1,25,24,False,sent,1,False,False
+hold until conclusive,1,25,24,True,observed,1,False,False
+hold until conclusive,1,25,48,False,pending,0,False,True
+hold until conclusive,1,25,48,True,pending,1,False,True
+hold until conclusive,1,48,0,False,sent,1,False,False
+hold until conclusive,1,48,0,True,observed,1,False,False
+hold until conclusive,1,48,2,False,sent,1,False,False
+hold until conclusive,1,48,2,True,observed,1,False,False
+hold until conclusive,1,48,8,False,sent,1,False,False
+hold until conclusive,1,48,8,True,observed,1,False,False
+hold until conclusive,1,48,24,False,sent,1,False,False
+hold until conclusive,1,48,24,True,observed,1,False,False
+hold until conclusive,1,48,48,False,sent,1,False,False
+hold until conclusive,1,48,48,True,observed,1,False,False
+hold until conclusive,6,0,0,False,sent,1,False,False
+hold until conclusive,6,0,0,True,observed,1,False,False
+hold until conclusive,6,0,2,False,pending,0,False,True
+hold until conclusive,6,0,2,True,pending,1,False,True
+hold until conclusive,6,0,8,False,pending,0,False,True
+hold until conclusive,6,0,8,True,pending,1,False,True
+hold until conclusive,6,0,24,False,pending,0,False,True
+hold until conclusive,6,0,24,True,pending,1,False,True
+hold until conclusive,6,0,48,False,pending,0,False,True
+hold until conclusive,6,0,48,True,pending,1,False,True
+hold until conclusive,6,1,0,False,sent,1,False,False
+hold until conclusive,6,1,0,True,observed,1,False,False
+hold until conclusive,6,1,2,False,pending,0,False,True
+hold until conclusive,6,1,2,True,pending,1,False,True
+hold until conclusive,6,1,8,False,pending,0,False,True
+hold until conclusive,6,1,8,True,pending,1,False,True
+hold until conclusive,6,1,24,False,pending,0,False,True
+hold until conclusive,6,1,24,True,pending,1,False,True
+hold until conclusive,6,1,48,False,pending,0,False,True
+hold until conclusive,6,1,48,True,pending,1,False,True
+hold until conclusive,6,2,0,False,sent,1,False,False
+hold until conclusive,6,2,0,True,observed,1,False,False
+hold until conclusive,6,2,2,False,sent,1,False,False
+hold until conclusive,6,2,2,True,observed,1,False,False
+hold until conclusive,6,2,8,False,pending,0,False,True
+hold until conclusive,6,2,8,True,pending,1,False,True
+hold until conclusive,6,2,24,False,pending,0,False,True
+hold until conclusive,6,2,24,True,pending,1,False,True
+hold until conclusive,6,2,48,False,pending,0,False,True
+hold until conclusive,6,2,48,True,pending,1,False,True
+hold until conclusive,6,6,0,False,sent,1,False,False
+hold until conclusive,6,6,0,True,observed,1,False,False
+hold until conclusive,6,6,2,False,sent,1,False,False
+hold until conclusive,6,6,2,True,observed,1,False,False
+hold until conclusive,6,6,8,False,pending,0,False,True
+hold until conclusive,6,6,8,True,pending,1,False,True
+hold until conclusive,6,6,24,False,pending,0,False,True
+hold until conclusive,6,6,24,True,pending,1,False,True
+hold until conclusive,6,6,48,False,pending,0,False,True
+hold until conclusive,6,6,48,True,pending,1,False,True
+hold until conclusive,6,12,0,False,sent,1,False,False
+hold until conclusive,6,12,0,True,observed,1,False,False
+hold until conclusive,6,12,2,False,sent,1,False,False
+hold until conclusive,6,12,2,True,observed,1,False,False
+hold until conclusive,6,12,8,False,sent,1,False,False
+hold until conclusive,6,12,8,True,observed,1,False,False
+hold until conclusive,6,12,24,False,pending,0,False,True
+hold until conclusive,6,12,24,True,pending,1,False,True
+hold until conclusive,6,12,48,False,pending,0,False,True
+hold until conclusive,6,12,48,True,pending,1,False,True
+hold until conclusive,6,23,0,False,sent,1,False,False
+hold until conclusive,6,23,0,True,observed,1,False,False
+hold until conclusive,6,23,2,False,sent,1,False,False
+hold until conclusive,6,23,2,True,observed,1,False,False
+hold until conclusive,6,23,8,False,sent,1,False,False
+hold until conclusive,6,23,8,True,observed,1,False,False
+hold until conclusive,6,23,24,False,pending,0,False,True
+hold until conclusive,6,23,24,True,pending,1,False,True
+hold until conclusive,6,23,48,False,pending,0,False,True
+hold until conclusive,6,23,48,True,pending,1,False,True
+hold until conclusive,6,24,0,False,sent,1,False,False
+hold until conclusive,6,24,0,True,observed,1,False,False
+hold until conclusive,6,24,2,False,sent,1,False,False
+hold until conclusive,6,24,2,True,observed,1,False,False
+hold until conclusive,6,24,8,False,sent,1,False,False
+hold until conclusive,6,24,8,True,observed,1,False,False
+hold until conclusive,6,24,24,False,sent,1,False,False
+hold until conclusive,6,24,24,True,observed,1,False,False
+hold until conclusive,6,24,48,False,pending,0,False,True
+hold until conclusive,6,24,48,True,pending,1,False,True
+hold until conclusive,6,25,0,False,sent,1,False,False
+hold until conclusive,6,25,0,True,observed,1,False,False
+hold until conclusive,6,25,2,False,sent,1,False,False
+hold until conclusive,6,25,2,True,observed,1,False,False
+hold until conclusive,6,25,8,False,sent,1,False,False
+hold until conclusive,6,25,8,True,observed,1,False,False
+hold until conclusive,6,25,24,False,sent,1,False,False
+hold until conclusive,6,25,24,True,observed,1,False,False
+hold until conclusive,6,25,48,False,pending,0,False,True
+hold until conclusive,6,25,48,True,pending,1,False,True
+hold until conclusive,6,48,0,False,sent,1,False,False
+hold until conclusive,6,48,0,True,observed,1,False,False
+hold until conclusive,6,48,2,False,sent,1,False,False
+hold until conclusive,6,48,2,True,observed,1,False,False
+hold until conclusive,6,48,8,False,sent,1,False,False
+hold until conclusive,6,48,8,True,observed,1,False,False
+hold until conclusive,6,48,24,False,sent,1,False,False
+hold until conclusive,6,48,24,True,observed,1,False,False
+hold until conclusive,6,48,48,False,sent,1,False,False
+hold until conclusive,6,48,48,True,observed,1,False,False
+hold until conclusive,24,0,0,False,sent,1,False,False
+hold until conclusive,24,0,0,True,observed,1,False,False
+hold until conclusive,24,0,2,False,pending,0,False,True
+hold until conclusive,24,0,2,True,pending,1,False,True
+hold until conclusive,24,0,8,False,pending,0,False,True
+hold until conclusive,24,0,8,True,pending,1,False,True
+hold until conclusive,24,0,24,False,pending,0,False,True
+hold until conclusive,24,0,24,True,pending,1,False,True
+hold until conclusive,24,0,48,False,pending,0,False,True
+hold until conclusive,24,0,48,True,pending,1,False,True
+hold until conclusive,24,1,0,False,sent,1,False,False
+hold until conclusive,24,1,0,True,observed,1,False,False
+hold until conclusive,24,1,2,False,pending,0,False,True
+hold until conclusive,24,1,2,True,pending,1,False,True
+hold until conclusive,24,1,8,False,pending,0,False,True
+hold until conclusive,24,1,8,True,pending,1,False,True
+hold until conclusive,24,1,24,False,pending,0,False,True
+hold until conclusive,24,1,24,True,pending,1,False,True
+hold until conclusive,24,1,48,False,pending,0,False,True
+hold until conclusive,24,1,48,True,pending,1,False,True
+hold until conclusive,24,2,0,False,sent,1,False,False
+hold until conclusive,24,2,0,True,observed,1,False,False
+hold until conclusive,24,2,2,False,sent,1,False,False
+hold until conclusive,24,2,2,True,observed,1,False,False
+hold until conclusive,24,2,8,False,pending,0,False,True
+hold until conclusive,24,2,8,True,pending,1,False,True
+hold until conclusive,24,2,24,False,pending,0,False,True
+hold until conclusive,24,2,24,True,pending,1,False,True
+hold until conclusive,24,2,48,False,pending,0,False,True
+hold until conclusive,24,2,48,True,pending,1,False,True
+hold until conclusive,24,6,0,False,sent,1,False,False
+hold until conclusive,24,6,0,True,observed,1,False,False
+hold until conclusive,24,6,2,False,sent,1,False,False
+hold until conclusive,24,6,2,True,observed,1,False,False
+hold until conclusive,24,6,8,False,pending,0,False,True
+hold until conclusive,24,6,8,True,pending,1,False,True
+hold until conclusive,24,6,24,False,pending,0,False,True
+hold until conclusive,24,6,24,True,pending,1,False,True
+hold until conclusive,24,6,48,False,pending,0,False,True
+hold until conclusive,24,6,48,True,pending,1,False,True
+hold until conclusive,24,12,0,False,sent,1,False,False
+hold until conclusive,24,12,0,True,observed,1,False,False
+hold until conclusive,24,12,2,False,sent,1,False,False
+hold until conclusive,24,12,2,True,observed,1,False,False
+hold until conclusive,24,12,8,False,sent,1,False,False
+hold until conclusive,24,12,8,True,observed,1,False,False
+hold until conclusive,24,12,24,False,pending,0,False,True
+hold until conclusive,24,12,24,True,pending,1,False,True
+hold until conclusive,24,12,48,False,pending,0,False,True
+hold until conclusive,24,12,48,True,pending,1,False,True
+hold until conclusive,24,23,0,False,sent,1,False,False
+hold until conclusive,24,23,0,True,observed,1,False,False
+hold until conclusive,24,23,2,False,sent,1,False,False
+hold until conclusive,24,23,2,True,observed,1,False,False
+hold until conclusive,24,23,8,False,sent,1,False,False
+hold until conclusive,24,23,8,True,observed,1,False,False
+hold until conclusive,24,23,24,False,pending,0,False,True
+hold until conclusive,24,23,24,True,pending,1,False,True
+hold until conclusive,24,23,48,False,pending,0,False,True
+hold until conclusive,24,23,48,True,pending,1,False,True
+hold until conclusive,24,24,0,False,sent,1,False,False
+hold until conclusive,24,24,0,True,observed,1,False,False
+hold until conclusive,24,24,2,False,sent,1,False,False
+hold until conclusive,24,24,2,True,observed,1,False,False
+hold until conclusive,24,24,8,False,sent,1,False,False
+hold until conclusive,24,24,8,True,observed,1,False,False
+hold until conclusive,24,24,24,False,sent,1,False,False
+hold until conclusive,24,24,24,True,observed,1,False,False
+hold until conclusive,24,24,48,False,pending,0,False,True
+hold until conclusive,24,24,48,True,pending,1,False,True
+hold until conclusive,24,25,0,False,sent,1,False,False
+hold until conclusive,24,25,0,True,observed,1,False,False
+hold until conclusive,24,25,2,False,sent,1,False,False
+hold until conclusive,24,25,2,True,observed,1,False,False
+hold until conclusive,24,25,8,False,sent,1,False,False
+hold until conclusive,24,25,8,True,observed,1,False,False
+hold until conclusive,24,25,24,False,sent,1,False,False
+hold until conclusive,24,25,24,True,observed,1,False,False
+hold until conclusive,24,25,48,False,pending,0,False,True
+hold until conclusive,24,25,48,True,pending,1,False,True
+hold until conclusive,24,48,0,False,sent,1,False,False
+hold until conclusive,24,48,0,True,observed,1,False,False
+hold until conclusive,24,48,2,False,sent,1,False,False
+hold until conclusive,24,48,2,True,observed,1,False,False
+hold until conclusive,24,48,8,False,sent,1,False,False
+hold until conclusive,24,48,8,True,observed,1,False,False
+hold until conclusive,24,48,24,False,sent,1,False,False
+hold until conclusive,24,48,24,True,observed,1,False,False
+hold until conclusive,24,48,48,False,sent,1,False,False
+hold until conclusive,24,48,48,True,observed,1,False,False

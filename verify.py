@@ -39,9 +39,12 @@ def execute(folder, report):
                     exec(compile(source, label, "exec"), namespace)
                 expected = "".join("".join(o["text"]) for o in cell["outputs"])
                 require(captured.getvalue() == expected, f"Printed output differs in {label}")
-            result = json.loads(Path(report).read_text(encoding="utf-8"))
-            expected = json.loads((folder / report).read_text(encoding="utf-8"))
-            require(result == expected, f"Generated report differs from {report}")
+            if report is None:
+                namespace["_csv_output"] = Path("results.csv").read_text(encoding="utf-8")
+            else:
+                result = json.loads(Path(report).read_text(encoding="utf-8"))
+                expected = json.loads((folder / report).read_text(encoding="utf-8"))
+                require(result == expected, f"Generated report differs from {report}")
         finally:
             os.chdir(origin)
     return namespace
@@ -107,25 +110,47 @@ def reconciliation(env):
             "after.csv": env["target_csv"]}
 
 
+LEGACY = {
+    "ai-log-retention": ("retention-review.json", retention),
+    "rag-revocation": ("revocation-review.json", revocation),
+    "erp-open-items": ("open-items-review.json", reconciliation),
+}
+
+
+def verify_table(folder, env):
+    table = env["_csv_output"]
+    require(table == as_csv(env["rows"]), "Result table does not match the computed rows")
+    if (folder / "input.csv").exists() or "DATA" in env:
+        source = (folder / "input.csv").read_text(encoding="utf-8")
+        require(env.get("DATA") == source, f"Input differs in {folder.name}")
+    return {"results.csv": table}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("studies", nargs="*", help="Study folder names. Default is all.")
     parser.add_argument("--write-csv", action="store_true",
-                        help="replace the published CSV files using verified notebook outputs")
+                        help="replace study CSV outputs after execution")
     args = parser.parse_args()
     require(__debug__, "Run without -O so the notebook assertions are active")
-    for slug, report, check in [
-        ("ai-log-retention", "retention-review.json", retention),
-        ("rag-revocation", "revocation-review.json", revocation),
-        ("erp-open-items", "open-items-review.json", reconciliation),
-    ]:
+    available = {p.parent.name for p in STUDIES.glob("*/*.ipynb")}
+    catalog = json.loads((STUDIES.parent / "catalog.json").read_text(encoding="utf-8"))
+    require(len(available) == len(catalog) and available == {r["study"] for r in catalog},
+            "Catalog and notebooks disagree")
+    missing = set(args.studies) - available
+    if missing:
+        parser.error(f"Unknown studies: {sorted(missing)}")
+    for slug in args.studies or sorted(available):
         folder = STUDIES / slug
+        report, check = LEGACY.get(slug, (None, None))
         env = execute(folder, report)
-        for name, text in check(env).items():
+        files = check(env) if check else verify_table(folder, env)
+        for name, text in files.items():
             file = folder / name
             if args.write_csv:
                 file.write_text(text, encoding="utf-8", newline="\n")
             require(file.read_text(encoding="utf-8") == text, f"CSV differs from {file}")
-        print(f"PASS {slug} | printed output, JSON, CSV and consistency checks")
+        print(f"PASS {slug} | printed output, evidence and consistency checks")
 
 
 if __name__ == "__main__":
